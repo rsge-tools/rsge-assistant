@@ -1,6 +1,6 @@
 {
   "name": "rsge-assistant",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "description": "Your own AI helps you with rs.ge, the tax portal of the country of Georgia: status check, notices, fines, the monthly 1% declaration and all 369 applications. You sign in, send and pay yourself. Not made or approved by the Revenue Service.",
   "author": { "name": "rs.ge assistant" },
   "repository": "https://github.com/rsge-tools/rsge-assistant",

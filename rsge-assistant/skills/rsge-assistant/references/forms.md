@@ -29,7 +29,7 @@ Many people do not know the name of what they need. Ask what they want to reach,
 3. Show everything you will type, and the price and speed. Ask for a yes.
 4. Fill in, read it back, compare.
 5. Tell the person what გაგზავნა does and let them press it. Files (passport copy and so on) they attach themselves.
-6. Later: the answer appears in applications and notices. "ხარვეზი" means something must be corrected by a deadline.
+6. Later: the answer appears in applications and notices. "ხარვეზი" means something must be corrected by a deadline: open the application, read the comment and the date, and send what is missing from there. No date to be seen: treat it as this week, or call the hotline 2 299 299. What happens after the deadline we did not check (?).
 
 A tick that says "I confirm" or "I agree" is a statement by the person. Read it to them and let them tick it.
 
@@ -57,7 +57,7 @@ Conditions, limits, deadlines and what happens afterwards for debt in parts, hom
 - **No-debt:** look at the debt page first. If there is a debt, pay before applying.
 - **Small business status:** after it is granted, the small business declaration must be ticked in the information card, or the monthly form will not open. Before applying, check the list of forbidden activities (`rules.md`). "Consulting" is forbidden and a common trap. Losing the status later costs 500 GEL and 20% tax from January.
 - **VAT registration:** a big step with monthly returns after it. Check first whether the limit was really passed (`rules.md`, VAT) and advise an accountant.
-- **Refund:** `rules-forms.md` 7. Small amounts are easier to leave as credit for next month's tax.
+- **Refund:** `rules-forms.md` 7. A small and recent sum is easier to leave as credit for next month's tax. One from three years ago must be asked for before 31 December.
 
 ## Individual property tax (its own page, not an application)
 https://eservices.rs.ge/app/Declaration , return by 1 November, payment by 15 November. From an official 2026 video, not tried by us:

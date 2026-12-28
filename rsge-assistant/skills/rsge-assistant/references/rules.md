@@ -20,7 +20,8 @@ The rules behind single applications (debt in parts, renting a home, wrong recei
 | Private sale with a taxable gain (home, car, land, shares) | return and payment by the 15th of the next month, since 2024 | TC 153(12) |
 | Advance and correction e-invoices received | buyer confirms or rejects by the 10th of the next month, from 1 February 2027 | Order 380 of 10 Dec 2026 |
 | Individual property tax | return by 1 November, payment by 15 November | TC 205(12),(14) |
-| Company property tax | return and payment by 1 April | TC 205 |
+| Company property tax | return and payment for last year by 1 April; advance for this year by 15 June; land by 15 November (`company.md` 9) | TC 205 |
+| Company financial statement | 1 October, on reportal.ge, not rs.ge (`company.md` 8) | accounting law |
 
 **Counting days (TC 3):** the count starts the day after the event. Days are calendar days unless the law says working days. A deadline on a Saturday, Sunday or public holiday moves to the next working day. Electronic filing and bank payment count until 24:00. Public holidays are in the Labour Code; early January has several, so name the last safe working day before them.
 
@@ -34,7 +35,7 @@ The rules behind single applications (debt in parts, renting a home, wrong recei
 - Forbidden activity, or three cash register fines in a year: status lost from 1 January of that year, 20% tax, 500 GEL fine (TC 89, 288). New status only from the year after.
 - Only 1% income: no yearly return. Other income not taxed at source, or a year with part of it outside the status: yearly return for that part.
 - Break from work: file the last month, then set the status to inactive in the information card (RS). A full stop of activity also needs a return within 30 working days (TC 153(2)); details in `rules-forms.md` 4.
-- Hired staff must be in the employee register.
+- Hired staff must be in the employee register **before the first working day**, 200 GEL for each missing person; the director may be left out. Pension contributions: `company.md` 7.
 
 ## 3. VAT (18%)
 - **Registration is mandatory when VAT-taxable sales pass 100,000 GEL in any 12 months in a row. Apply within 2 working days** (TC 165). VAT is due from the sale that passed the limit. The 1% status gives no exception.
@@ -50,12 +51,13 @@ The rules behind single applications (debt in parts, renting a home, wrong recei
 - Services tied to real estate follow the property. Goods exports do count (TC 165(7)).
 - Proof to keep for foreign clients: contract with name and address, foreign registration or tax number, invoices, bank statements. (Common sense, no official list found.)
 - What rs.ge's automatic letter "above 90,000 GEL in 11 months" counts is not published. It may include foreign income.
-- **Reverse charge:** a Georgian business that buys services from abroad (software, adverts, freelancers) owes 18% VAT on them even without being registered, by the 15th of the next month (TC 161, 165², 168(4)); free only if the service is VAT-exempt. Details: `savings.md` 7. Accountant.
-- Leaving VAT: 12-month sales at or under 100,000 and a year since registration.
+- **Reverse charge:** a Georgian business that buys services from abroad (software, adverts, freelancers) owes 18% VAT on them even without being registered, by the 15th of the next month (TC 161, 165², 168(4)); free only if the service is VAT-exempt. By the wording of the law it stays due even when the seller already added Georgian VAT (?). Details: `savings.md` 7, `vat.md` 6. Accountant.
+- Leaving VAT: 12-month sales at or under 100,000 and a year since registration. The stock that is left is taxed (`vat.md` 9).
+- **Advances do not count to the 100,000, rent does,** by our reading homes too (?) (`vat.md` 2). VAT on purchases, refunds, invoices: `vat.md`.
 
 ## 4. Other taxes, short
 - Yearly income tax 20%; home rented out to a tenant for living 5% (with a company as tenant it depends on the register: `rules-forms.md` 2); gain on a home sold within 2 years or a car within 6 months 5%, later free; other things 20% within 2 years, later mostly free (TC 81, 82). Traps: `savings.md` 4.
-- LLC: 15% on distributed profit and some costs, plus 5% on dividends (TC 97, 98, 130).
+- LLC: 15% on distributed profit and some costs, counted as payout / 0.85 x 15%, plus 5% on dividends (TC 97, 98, 130). Traps: `company.md`.
 - Individual property tax: none, except land, when the family's income last year was 100,000 GEL or less (TC 206). **Only for returns due in 2026 and later;** before that the limit was 40,000, with a low rate up to 100,000. For the 1% status only 25% of turnover counts as family income (TC 202(6)). Many have overpaid: `savings.md` 2.
 - Foreign bank account of an entrepreneur or company: tell rs.ge within 5 working days of opening (TC 43(2)).
 
@@ -68,7 +70,7 @@ The rules behind single applications (debt in parts, renting a home, wrong recei
 | 273 | registration rules broken | 500 GEL |
 | 277 / 279 | ignoring a lawful demand / not giving information | 800, repeat 2,000 / 400, repeat 1,000 GEL |
 | 281 | no cash register, not used, receipt too low | 200 GEL each; lost register 3,000, again within 60 days 6,000 |
-| 282 | working without VAT registration | 5% of the taxable sales in that time |
+| 282 | working without VAT registration | 5% of the taxable sales in that time, on top of the VAT itself and the interest |
 | 282 | invoice not issued on request / fake invoice | 100% / 200% of the VAT |
 | 286 | goods without a waybill | 500, repeat 5,000 GEL |
 | 288⁵ | hired person not in the register | 200 GEL a person |
@@ -77,7 +79,7 @@ The rules behind single applications (debt in parts, renting a home, wrong recei
 Repeat = within 12 months (a lost cash register: 60 days). Understating by more than 100,000 GEL is a crime: lawyer. Limitation: 3 years from the end of the calendar year; one more year for the office if the person files something for that period in the last year (TC 4(7)). That extra year does not help the person: `savings.md` 3.
 
 ## 6. Relief and appeal
-- Honest mistake or not knowing: the tax office, the dispute body or a court may cancel the sanction, they do not have to (TC 269(7)). The law names no separate form; the clear way is to ask for it in the appeal, inside the 30 days. It covers sanctions, not interest: in case 26400/2/2025 the Dispute Council cancelled the fine and left the tax and the interest. Force majeure: none (269(5)).
+- Honest mistake or not knowing: the tax office, the dispute body or a court may cancel the sanction, they do not have to (TC 269(7)). The law names no separate form; the clear way is to ask for it in the appeal, inside the 30 days. It covers sanctions, not interest: in case 26400/2/2025 the Dispute Council cancelled the fine and left the tax and the interest. In 22538/2/2024 it took off the interest too, so ask for both. Force majeure: none (269(5)).
 - Corrected return before the audit decision: no fine for the wrong data (269(6)). But once an audit notice is delivered or posted on the user page, no return for that period can be filed (69(4)).
 - After an audit: half the fines if all the tax and half the fines are paid within 30 days and the amount is accepted. This gives up the dispute (269(11)).
 - A warning instead of a fine is possible only for 273, 281, 286(1), 286(11), 288⁵, 291, and not for a repeated breach (270(7)).
@@ -91,7 +93,7 @@ Repeat = within 12 months (a lost cash register: 60 days). Understating by more 
 Tax residency certificate: 20 working days free, 5 days 50 GEL, 1 day 100 GEL. Free from the user page: no-debt certificate, income certificate, small business status and its changes, taxpayer and VAT registration certificates, stopping or restarting activity.
 
 ## 8. Tax residency (TC 34)
-183 days or more in Georgia in any 12 months in a row that end in the tax year = resident for that whole year. Part of a day counts. There is a separate route for high net worth people.
+183 days or more in Georgia in any 12 months in a row that end in the tax year = resident for that whole year. Part of a day counts, and so do trips abroad for holiday, treatment, business or study (TC 34(3)). There is a separate route for high net worth people. Both, and all other rules for foreigners: `foreigners.md`.
 
 ## 9. Not known, do not guess
 - rs.ge's own rules about automated tools: none found, for or against.

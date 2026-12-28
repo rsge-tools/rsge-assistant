@@ -27,6 +27,8 @@ For every hit give four things: what the rule says, what it is worth in GEL (as 
 
 **A correction can cost money too.** Before you suggest one, collect all the facts it depends on, and compare the return with what the registries show. If the new count makes the person owe more, say so plainly: a mistake has to be corrected in both directions (TC 69(1)). Never help to leave something out. Never promise a refund: say "it looks like", and let the person send it.
 
+**More for special cases:** company or its owner `company.md` 1 · registered for VAT or near the limit `vat.md` 1 · foreigner, or living or earning abroad `foreigners.md` 1.
+
 ## 2. Property tax of individuals
 **Who pays.** On a home, building, car, yacht or aircraft: only a family whose income in the year before was over the limit. Then 0.8 to 1% of the market value of **everything**, not of the part above the limit. Land is separate, see below. (TC 202(5), 206(1))
 
@@ -41,6 +43,7 @@ The new limit came with law 1874 of 30 September 2026 and covers returns due in 
 
 - **The 1% status: only 25% of the turnover counts** (TC 202(6)). In force since at least 2013. Up to 160,000 GEL of turnover alone was free before, up to 400,000 is free now. Months before the status started count in full. The form does not say any of this, so people tick the highest box.
 - **Family** = spouse and minor children always. Parents, adult children, brothers and sisters only if they live permanently in the same household, and the taxpayer says who does (TC 8(16)). Wedding year: own income before the wedding plus joint income after it (guide N1432).
+- **Georgian citizens who live abroad and are not tax residents:** only their income from Georgia counts (TC 202(7)). A salary abroad stays out.
 - **Counts:** gross salary, rent, interest, dividends, profit, even when tax was already taken. Whether tax-free income such as foreign dividends counts is not settled; the wording points to yes (?). **Does not count:** gifts and inheritance from family, the sale of a home owned over 2 years, micro and fixed-tax income (TC 202(7)).
 - **Cars count, and only the months of ownership.** A month counts if the person owned the thing on the 15th (TC 202(9), O996 91). Things sold during the year still belong in the return.
 - **Land has no income limit.** Whoever owns it on 1 April pays for the year. Up to 5 hectares of farm land owned since 1 March 2004 is free, and so is a highland resident's land in the highland place, but not land that is rented or lent to somebody (TC 203, 206).
@@ -74,7 +77,7 @@ How to do it: the person opens the old return on the property tax page and press
 
 ## 4. Selling a home, car, land, shares
 - **Return and payment by the 15th of the next month,** not next March, when a private sale brings a taxable gain. Since 1 January 2024 (TC 153(12)). It is a monthly declaration on decl.rs.ge, "income tax on supply of property/asset", not an application. The date on the document counts, not the registration. Missed it: 5% of the tax up to 2 months late, then 10%, plus interest.
-- **Home with its land:** free when owned over 2 years, otherwise 5% of the gain. Having rented it out does not matter. **Car:** free after 6 months, otherwise 5%. **Land, shop, shares, other things:** free after 2 years, otherwise 20% (TC 81, 82(1)).
+- **Home with its land:** free when owned over 2 years, otherwise 5% of the gain. Having rented it out does not matter. **Car:** free after 6 months, otherwise 5%. **Land, shop, shares, other things:** free after 2 years, otherwise 20% (TC 81, 82(1)). This is income tax only: a **shop, office or garage building** can also bring 18% VAT, even in one private sale (`vat.md` 8).
 - Traps at 20%: a shop or other thing used in business, renting out included, unless 2 years have passed since that ended; a hotel room; the right to a flat that is not finished yet, passed on under a preliminary contract (public rulings 143 and 175 of 2026).
 - A gift from, or an inheritance after, a spouse, child or parent brings the earlier owner's time with it. Repairs with documents raise the purchase price, so keep the papers.
 - Check the dates **before** signing: some weeks can be worth the whole tax. People who build or trade as a business have other rules.
@@ -88,7 +91,7 @@ How: application for the certificate on rs.ge, which goes to **one** employer. P
 
 ## 6. Gifts, foreign income, crypto
 - **Gifts** are free from a spouse, child, grandchild, parent, brother, sister, nephew or niece. From a grandparent, uncle or aunt free up to 150,000 GEL a year. From anybody else, also a cousin, an in-law (an aunt's husband too) or an unmarried partner, 1,000 GEL a year are free, all such gifts together. Then 20% of the market value above that (?), in the yearly return by 31 March (TC 82(1), 153). The direction matters: it is the receiver's place as heir of the giver. A loan is not a gift, so put it in writing.
-- **Income from abroad** of a tax resident is free of income tax, for example foreign rent, dividends or shares. **Work done while sitting in Georgia is not foreign income,** whoever pays for it (TC 82(1), 104(1)).
+- **Income from abroad** of a tax resident is free of income tax, for example foreign rent, dividends or shares. **Work done while sitting in Georgia is not foreign income,** whoever pays for it (TC 82(1), 104(1)). For a resident, service work done abroad for a foreign client is normally Georgian income too; on site in the client's own country it is not settled (?) (`foreigners.md` 3).
 - **Selling crypto:** free of income tax for a private person (public ruling 201 of 28 June 2019). Mining and trading as a business were not checked.
 - Tax taken abroad: the credit in TC 124 is written for companies. A private person needs the tax treaty with that country: accountant.
 
@@ -101,24 +104,25 @@ How: application for the certificate on rs.ge, which goes to **one** employer. P
 | Work for a foreign business | yes | yes | **no** |
 | Goods sent abroad (export) | yes | yes | **yes** |
 | Rent of a shop or office | no, yearly return at 20% | no | **yes** |
+| Rent of a home | no, 5% | no | **yes**, by the wording of the law (`vat.md` 2) (?) |
 | Salary, dividends, interest, gifts, sale of a home or car | no | no | normally no |
 | Advance payment | depends on the method, below | the same | **no**, only when the work is done |
 
 (TC 88(3), 90, 158, 159, 162¹, 165; more in `rules.md` 2 and 3)
 
-- **Foreign software, cloud hosting, adverts, freelancers abroad: 18% VAT, even without VAT registration.** The buyer in business works it out and pays it, one calculation for each month, by the 15th of the next month (reverse charge, TC 161(2), 165²(2), 168(4); O996 65, form III-19). No minimum amount was found. For someone not registered for VAT it is a real cost. 300 GEL a month = 54 GEL VAT. Late: 5 or 10% fine plus interest; found by the office first: 50% (?). First look at the invoices: some large sellers already add Georgian VAT, and what to do then was not found. An accountant should confirm before old months are filed.
+- **Foreign software, cloud hosting, adverts, freelancers abroad: 18% VAT, even without VAT registration.** The buyer in business works it out and pays it, one calculation for each month, by the 15th of the next month (reverse charge, TC 161(2), 165²(2), 168(4); O996 65, form III-19). No minimum amount was found. For someone not registered for VAT it is a real cost; a part can come back after registering. 300 GEL a month = 54 GEL VAT. Late: 5 or 10% fine plus interest; found by the office first: 50% (?). **The seller already adds Georgian VAT?** By the wording of the law the business still owes it, so it may pay twice: give the seller the tax number as a business account, and see `vat.md` 6. An accountant should confirm before old months are filed.
 - **A month filed under the wrong month.** Signs: two returns for one month, none for the next. Repair: a corrected return for the first month, a first return for the missing one, and the running total (row 15) in the later months of that year. The new return counts as late: 5% of its tax up to 2 months, 10% after that, plus interest. An argument to try first: the Revenue Service's guide N2324 treats a *yearly* property return sent on time with the wrong year as filed, and the office itself fixes the period. Whether it accepts this for a *month* is open (?). So the person can write to the office first, name that guide, and file both returns if the answer is no. Do not wait for an answer when the 2 months are not over yet: file, then ask for the fine to be cancelled.
 - **When the status starts.** Since March 2026 from the day of the application; before that from the 1st of the next month. Income of that year from before the start is taxed at 20% after costs, in a yearly return by 31 March (O999 12, 14). Often forgotten.
 - **Cash or accrual.** A 1% payer without VAT registration may count income when the money comes, advances included, or when the work is delivered. One method for the whole year. Mixing them taxes an advance twice, and a corrected return brings that back (rs.ge FAQ, small business).
 - **One client who looks like an employer.** The office looks at what the work really is (TC 73(9)). Signs in its decisions: 85% or more of the income from one company, a former employer, the company's tools and tasks. The **company** is then charged 20% and a fine. A director's pay is never 1% income. Unsure: accountant, or an advance ruling.
-- **Money overpaid in one tax stops interest in another** (TC 272(2)). If interest was charged for days when the whole account was in plus, ask for a recalculation.
+- **Money overpaid in one tax stops interest in another** (TC 272(2)). If interest was charged for days when the whole account was in plus, ask the tax office in writing for a recalculation; a form for it exists only for property tax of private people (629).
 - **Losing the status reaches back to 1 January** after three cash register fines or a forbidden activity, and then only costs with papers count. So keep purchase papers even at 1%.
 - **Relief also works at 1%:** the 3,000 or 6,000 GEL of section 5 goes into row 25 of the monthly return. It saves 30 or 60 GEL a year. Far bigger: a business with the status of a mountain settlement enterprise pays no income tax on that work for 10 calendar years (TC 82(1)(ჰ³)).
 - **Pension:** joining is voluntary for an entrepreneur. The person pays 4% and the state adds 2% on the first 24,000 GEL a year and 1% from there to 60,000. After the first payment the 4% becomes a duty and no way out was found. Pension Fund, not rs.ge.
 
 ## 8. Paying people, and being paid
-- **You are in business and pay a private person** who is not a registered entrepreneur (designer, driver, cleaner, repair): keep back 20%, pay it to the budget at once, file by the 15th. The 1% status is no exception. Nothing kept back: you owe it (TC 154(1), (2)). "1,000 in the hand" costs 1,250, also afterwards: in its decisions the office adds the tax on top of what was paid out. Before paying, ask for the registration extract or status certificate and keep a copy.
-- **You are the registered entrepreneur and a client kept 20%:** that does not pay your tax, and you still owe your 1%. Send the client your extract, and ask it to correct its return and pay you the difference. In a decided case about rent the landlord had to pay the whole tax again (Dispute Council 26400/2/2025).
+- **You are in business and pay a private person** who is not a registered entrepreneur (designer, driver, cleaner, repair): keep back 20%, pay it to the budget at once, file by the 15th. The 1% status is no exception. Nothing kept back: you owe it (TC 154(1), (2)). "1,000 in the hand" costs 1,250, and 1,301 with the pension contributions (2% + 2%) that are also due for services of a person in the pension scheme (`company.md` 7). A true non-resident: 10% (`foreigners.md` 8). Also afterwards: in its decisions the office adds the tax on top of what was paid out. Before paying, ask for the registration extract or status certificate and keep a copy.
+- **You are the registered entrepreneur and a client kept 20%:** that does not pay your tax, and you still owe your 1%. Send the client your extract, and ask it to correct its return and pay you the difference; past months should work within the 3 years (?). If it refuses, you still have to file and pay your own 1%, and the rest is a matter between you and the client. In a decided case about rent the landlord had to pay the whole tax again (Dispute Council 26400/2/2025).
 - **Wages by a 1% payer** (hired staff only, not a freelancer): the first 6,000 GEL a year, all staff together, are free of income tax if the person's gross income last year was 50,000 GEL or less, or in the year in which they both registered and got the status (TC 94(4)). The return and the employee register are still due.
 - **A private family is not a tax agent.** A nanny or cleaner declares the income in the yearly return (20%). Household services can have micro status with zero tax (`rules-forms.md` 5); whether child care counts is open (?).
 - **Private pension scheme:** payments up to 6,000 GEL a year, also by the employer, are free of income tax (TC 82(1)(ბ⁴)). Read the exit rules first.
@@ -133,8 +137,8 @@ How: application for the certificate on rs.ge, which goes to **one** employer. P
 ## 10. New dates
 | Date | What |
 |---|---|
-| **31 December 2026** | last safe day for corrections and refund requests from 2023 (section 3); cheap excise for 2020 cars; report unused receipt-equivalent documents (`rules-forms.md` 10) |
-| 1 January 2027 | foreigners registered as labour immigrants on 1 March 2026 need the right to work and the permit, self-employed too. Work only for clients outside Georgia is not covered. Migration law: lawyer |
+| **31 December 2026** | last safe day for corrections and refund requests from 2023 (section 3); employers: unpaid fines about pension contributions missed since 1 May 2025 fall away if all contributions and interest are paid (`company.md` 7); VAT payers: quick refund of a credit, VAT on purchases of 2023 (`vat.md`); cheap excise for 2020 cars; report unused receipt-equivalent documents (`rules-forms.md` 10) |
+| 1 January 2027 | foreigners with an active registration in the labour database on 1 March 2026 need the right to work and the permit. **For other self-employed foreigners fines are possible since 1 May 2026.** Work only for clients outside Georgia is not covered (`foreigners.md` 4). Migration law: lawyer |
 | 15 January 2027 | December returns. Tax offices are mostly closed from 1 to 10 January, so ask questions before that |
 | **1 February 2027** | the buyer must confirm or reject advance and correction e-invoices by the 10th of the next month. Everything open that day: by 10 February. No fine was found (Order 380 of 10 December 2026) |
 | 1 January 2028 | planned end of several reliefs: small parcels, farmers' own produce, short-term letting at the fixed tax |

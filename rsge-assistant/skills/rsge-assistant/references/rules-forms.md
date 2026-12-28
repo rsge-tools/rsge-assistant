@@ -26,6 +26,7 @@ Sources: **TC** Tax Code https://matsne.gov.ge/ka/document/view/1043717 · on ht
 
 | Tenant | Without the entry |
 |---|---|
+| **Owner is not a tax resident** and a company pays | **10%**, with or without the entry (`foreigners.md` 5) |
 | Private person | still 5%, but not applying is fined 100 GEL (G1518, written for the law of 2023) |
 | Company that withholds tax when it pays | **20%**, unless the landlord was in the register before that payment. Register first (O996 111²(8)) |
 | Company, rent not taxed at source | 5% for the past year if entered before 1 April of the next year (O996 111²(9)) |
@@ -84,6 +85,7 @@ Not for VAT payers. The person must be a registered entrepreneur. Each calendar 
 - Money back within **1 month** (TC 63(1)); 15 days if the tax office itself collected it wrongly or twice (63(7)).
 - Ask within **3 years** from the end of the year in which the right arose (TC 4(8)). An old overpayment can be deleted after that: `savings.md` 3.
 - It first covers later recognised debts, by itself (63(2)).
+- Kind of overpayment in the form: paid twice or by mistake = "შეცდომით გადახდილი გადასახადი"; after a corrected return = "გადასახადის გადაანგარიშება" (our reading (?)). Give the date and reason of each sum.
 - Say why the overpayment arose; without a reason it is refused. Also refused while an audit is announced or running, or a postponed return is missing. A new request is allowed after a refusal (O916 13² to 13⁶).
 - If the office asks to correct something, open that notice: unread for 30 days means refusal.
 
