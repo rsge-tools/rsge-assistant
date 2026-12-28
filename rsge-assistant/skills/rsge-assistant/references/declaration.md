@@ -50,6 +50,8 @@ Show the person: the income lines with rates, the table, the tax, and what is ne
 ## 5. Hand over
 Repeat the period from the top line. Say: "The draft for [month] is saved: income X, tax Y. To file it, open it, press შემდეგ, check the page, and press გადაგზავნა. That files it." Leave both clicks to them: on the second page გადაგზავნა sits exactly where შემდეგ was, so a double click files it.
 
+**If you worked in the browser built into the Claude desktop app, the send button does nothing there.** The person opens rs.ge in their own browser, finds the draft under "გადასაგზავნი დეკლარაციები", checks it and sends it from there.
+
 A window asks for confirmation, then shows the registration number. Nobody should press send twice. After they say it is sent, look at the list: status გადაგზავნილი, with a registration number and date. Then the payment: amount = tax minus what is overpaid on the account card, treasury code 101001000. They pay in their bank or on rs.ge. Bank transfers can take up to 2 working days, so do not leave it to the 15th.
 
 ## Without a browser

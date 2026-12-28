@@ -14,10 +14,13 @@ A plugin that lets your own AI (Claude, and later ChatGPT) help you with **rs.ge
 ## What it never does
 You sign in, you press send, you pay. The assistant looks and prepares, shows you every figure first, and stops before any button that files, signs or pays. It never asks for your password or SMS code.
 
+## Read this first
+Anthropic, the maker of Claude, [strongly advises against](https://claude.com/docs/cowork/built-in-browser) letting Claude manage financial accounts or other people's personal data in a browser. An rs.ge account shows debts and payments, so this fits here. The careful way is to use the assistant without browser access: it prepares the figures, you type them in. If you do give it access, stay with it and check every figure. Do not use browser access for clients' accounts.
+
 ## Install in Claude
 1. Open https://claude.ai/customize/plugins, press **Add**, then **Add marketplace**.
 2. Enter `rsge-tools/rsge-assistant` and choose **rsge-assistant**.
-3. For work inside rs.ge, also add the **Claude in Chrome** extension and sign in to rs.ge in Chrome yourself.
+3. For work inside rs.ge, open the browser built into the Claude desktop app and sign in to rs.ge there yourself. A declaration cannot be sent from that browser: the assistant saves the draft, and you send it from your own browser. The **Claude in Chrome** extension is the second choice. Both need a paid Claude plan. Without a browser the assistant still explains, calculates and tells you what to click.
 4. Write: *Check my rs.ge.*
 
 In Claude Code: `/plugin marketplace add rsge-tools/rsge-assistant`, then `/plugin install rsge-assistant@rsge-tools`.

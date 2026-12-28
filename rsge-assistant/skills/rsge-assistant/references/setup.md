@@ -1,4 +1,22 @@
-# Set-up: reminders, safe login, other people's data
+# Set-up: which browser, reminders, safe login, other people's data
+
+## Which browser
+Checked in Anthropic's help pages on 28 December 2026. Apps change: trust what the person sees.
+
+| | Built into the Claude desktop app | Claude in Chrome |
+|---|---|---|
+| Set-up | nothing extra to install | a separate extension, Google Chrome only |
+| What the AI can reach | only sites the person signs in to there | also sites already signed in in Chrome, such as email or a bank |
+| Sign-in to rs.ge | once there, by the person; it can stay until browsing data is cleared or rs.ge ends the session | the sign-in already in Chrome |
+| Sending a declaration | not possible there; the person sends from their own browser | the person presses send and confirms |
+| Claude plan | paid plans | paid plans |
+
+- **Built-in first,** because the AI sees less of the person's life there.
+- **Chrome** when rs.ge is already open in it. Suggest a separate Chrome profile without email, bank and health accounts.
+- **ChatGPT:** @Chrome. We have not tried it on rs.ge.
+- **No browser** for a person who prefers not to give an AI access, for a plan without a browser, and always for the data of an accountant's clients.
+
+**The warning to pass on.** Anthropic strongly advises against using either browser to manage or act on sensitive information, such as financial accounts, medical information or other people's personal data (https://claude.com/docs/cowork/built-in-browser). It is advice, not a ban, and it does not name tax sites. An rs.ge account shows debts, payments and income, so say it and let the person decide.
 
 ## Reminders
 Two together are best, because each can fail:
@@ -23,6 +41,7 @@ This was read from the form and has not been tried with a real sub-user. After s
 
 ## Other people's data
 Georgian data protection law has a "personal use" exception, but an entrepreneur's tax work is business, so do not rely on it. The USA is not on Georgia's list of countries with adequate protection (Order 007 of 14 April 2026), and many AI services work there.
+- Do not use browser control in the account of an accountant's client, an employee or a customer. Work from figures the accountant gives you.
 - For the person's own data: tell them where it goes, and get their OK.
 - For employees, customers or an accountant's clients: the business needs a legal ground. The usual one is written consent from each person after being told about the weaker protection. Without it, work with totals and without names or ID numbers.
 - To file for another person, an individual's power of attorney must be notarised. Use a sub-user login for the client, never the client's own password.

@@ -16,7 +16,7 @@ Seen in a real individual entrepreneur's account on 28 Dec 2026. The site change
 | Notices (შეტყობინებები) | https://eservices.rs.ge/app/Notifications |
 | General information (ზოგადი ინფორმაცია) | https://eservices.rs.ge/PayerInfo.aspx |
 | Tax account (აღრიცხვა ანგარიშგება) | https://eservices.rs.ge/Accounting.aspx |
-| Declarations (დეკლარაციები) | https://decl.rs.ge/decls.aspx (open the main page first, then this) |
+| Declarations (დეკლარაციები) | https://decl.rs.ge/decls.aspx (open the main page and click its "დეკლარაციები" tile; going straight to the address can throw you back to the main page) |
 | Tax calendar | https://eservices.rs.ge/app/TaxCalendar |
 | Applications (განცხადებები) | https://eservices.rs.ge/ServiceRequests.aspx |
 | One application form | https://eservices.rs.ge/ServiceRequestNew.aspx?p=NUMBER |
@@ -31,47 +31,50 @@ Seen in a real individual entrepreneur's account on 28 Dec 2026. The site change
 | Pay a debt | https://eservices.rs.ge/PayDecl.aspx?type=2 |
 
 ### The rest of the menu
-Addresses taken from the menu itself. **We have not opened these pages**, so look first, tell the person what you see, and treat every button as SEND until you know what it does. All start with https://eservices.rs.ge unless shown in full.
+Opened on 28 Dec 2026 in one entrepreneur's account, look only: nothing was typed, added or sent. Most lists were empty there, so what a filled row looks like is not known. Treat every "add", "new", "edit" and "send" button as SEND until you know what it does. All start with https://eservices.rs.ge unless shown in full.
 
-| Page | Address |
-|---|---|
-| Trusted persons (ნდობით აღჭურვილი პირები) | /app/Representatives |
-| Personal data (პირადი მონაცემები) | /app/UserParameters |
-| Activity register (აქტივობის რეესტრი) | /app/ActivityLog |
-| Communicator (კომუნიკატორი) | /Interflow.aspx |
-| Debt deferral schedule (დავალიანების გადავადების გრაფიკი) | /app/DebtDelay |
-| Employment and services (დაქირავებით მუშაობა/მომსახურების გაწევა) | /app/EmpContractor |
-| Tenants at markets (მოიჯარე/ქვემოიჯარე პირთა რეესტრი) | /app/Tenant |
-| Tax agreement (საგადასახადო შეთანხმება) | /app/TaxAgreement |
-| Multinational group report | /app/cbc |
-| Calls from the Revenue Service (ზარების ისტორია) | /app/CallsHistory |
-| Purchases from individuals (ფიზიკური პირისგან შესყიდვები) | /app/IndPurchaseDoc |
-| Tax document (საგადასახადო დოკუმენტი) | /app/Invoice |
-| Special invoice (სპეც ანგარიშ-ფაქტურა) | /specinvoices.aspx |
-| Service fees (მომსახურების საფასურები) | /app/BalanceOperations |
-| Receipt-equivalent document (ჩგდ) | /ReceiptEquivalent.aspx |
-| Timber records (ხე-ტყის აღრიცხვა) | /app/WoodJournal |
-| POS terminal | /app/PosTerminal |
-| Seals (ა.გ.ს. ლუქები) | /Agslocks.aspx |
-| Excise and other stamps (მარკები) | /Redirect.ashx?Module=REDIRECTMODULE&ModuleId=100 (a message box asks first if they use stamps) |
-| Pay individual property tax | /PayDecl.aspx?type=1 |
-| Online payments | https://www.rs.ge/ePayments?cat=1&tab=1 |
-| Pay for a postal parcel | https://www.rs.ge/ePayments?cat=3&tab=1 |
-| Check a customs declaration | /app/CustomsNotifications |
-| Cargo transport (ტვირთის გადაზიდვა) | /app/TransportCargo |
-| Certificates of origin | /app/OriginCertificates |
-| Plant and animal advance notices | /PhytoVet.aspx |
-| Medicines (მედიკამენტები) | /medicaments.aspx |
-| Food agency permits (ნებართვები) | /NfaPermits.aspx |
-| FATCA | /Fatca.aspx |
-| Information release (ინფორმაციის გაცემა) | /InfoPermit.aspx |
-| INFOHUB (rules and guides) | /Redirect.ashx?Module=WIKI |
-| Documents for software makers | /app/Downloads |
+| Page | Address | What is there |
+|---|---|---|
+| Trusted persons (ნდობით აღჭურვილი პირები) | /app/Representatives | who may act for the person: მოქმედი (active), გაუქმებული (cancelled). "პირის დამატება" gives someone access |
+| Personal data (პირადი მონაცემები) | /app/UserParameters | email, phone, address, code word, password, and the SMS sign-in switch. **Every pencil and the switch change the account: leave them alone** |
+| Activity register (აქტივობის რეესტრი) | /app/ActivityLog | each sign-in: result, time, user, network address, phone. Starts with the last day or two, so widen the dates. Good for "was somebody else in my account?" |
+| Communicator (კომუნიკატორი) | /Interflow.aspx | letters to and from the Revenue Service. The blue button starts a new one |
+| Debt deferral schedule (დავალიანების გადავადების გრაფიკი) | /app/DebtDelay | agreements to pay a debt in parts, new application with or without security (უზრუნველყოფით / უზრუნველყოფის გარეშე), and a calculator |
+| Employment and services (დაქირავებით მუშაობა/მომსახურების გაწევა) | /app/EmpContractor | questionnaires on whether work is employment or a service; "ახალი კითხვარი" starts one |
+| Tenants at markets (მოიჯარე/ქვემოიჯარე პირთა რეესტრი) | /app/Tenant | tenants, subtenants and market areas, for market owners |
+| Tax agreement (საგადასახადო შეთანხმება) | /app/TaxAgreement | agreements to reduce a tax debt or fees; three kinds of new application |
+| Multinational group report | /app/cbc | notice and report of a multinational group |
+| Calls from the Revenue Service (ზარების ისტორია) | /app/CallsHistory | calls they made, with date and subject. "უკუკავშირზე მოთხოვნის გაგზავნა" asks them to call back |
+| Purchases from individuals (ფიზიკური პირისგან შესყიდვები) | /app/IndPurchaseDoc | documents as buyer and as seller |
+| Tax document (საგადასახადო დოკუმენტი) | /app/Invoice | as seller, buyer or carrier; with or without transport |
+| Special invoice (სპეც ანგარიშ-ფაქტურა) | /specinvoices.aspx | as seller and as buyer, for fuel |
+| Service fees (მომსახურების საფასურები) | /app/BalanceOperations | fees charged and paid, such as customs fees for parcels, and "ბალანსი" (balance). **The debt page leaves these out.** A red ! only means "charged": look for the payment row next to it |
+| Receipt-equivalent document (ჩგდ) | /ReceiptEquivalent.aspx | register, stock count (ინვენტარიზაცია), and adding the stock still held (ნაშთად არსებული ჩგდ-ების დამატება) |
+| Timber records (ხე-ტყის აღრიცხვა) | /app/WoodJournal | opening stock, journal, notices, active stock. A private purchase of wood can appear here too |
+| POS terminal | /app/PosTerminal | bank terminals and their sales figures |
+| Seals (ა.გ.ს. ლუქები) | /Agslocks.aspx | applications about seals at filling stations |
+| Excise and other stamps (მარკები) | /Redirect.ashx?Module=REDIRECTMODULE&ModuleId=100 | not opened: a message box asks first if they use stamps |
+| Pay individual property tax | /PayDecl.aspx?type=1 | the year's charge and a list of banks |
+| Online payments | https://www.rs.ge/ePayments?cat=1&tab=1 | public page, no sign-in |
+| Pay for a postal parcel | https://www.rs.ge/ePayments?cat=3&tab=1 | public page, no sign-in |
+| Check a customs declaration | /app/CustomsNotifications | messages about customs declarations, with a deadline to answer |
+| Cargo transport (ტვირთის გადაზიდვა) | /app/TransportCargo | search, register, port to customs warehouse |
+| Certificates of origin | /app/OriginCertificates | applications and their status |
+| Plant and animal advance notices | /PhytoVet.aspx | documents and templates |
+| Medicines (მედიკამენტები) | /medicaments.aspx | documents, and held ones (შეჩერებულები) |
+| Food agency permits (ნებართვები) | /NfaPermits.aspx | applications, permits, payment status |
+| FATCA | /Fatca.aspx | sent an ordinary entrepreneur to the tax calendar instead |
+| Information release (ინფორმაციის გაცემა) | /InfoPermit.aspx | stayed empty for an ordinary entrepreneur |
+| INFOHUB (rules and guides) | /Redirect.ashx?Module=WIKI | not opened from the menu; the public address is https://infohub.rs.ge |
+| Documents for software makers | /app/Downloads | technical documents, contact for programmers |
 
 Anything else: "მენიუ" at the top left has a search box. An LLC or a customs user can have more items than this list.
 
 ## 2. Where a click sends, pays or gives up a right
-Leave these buttons to the person:
+Leave these buttons to the person.
+
+**No second question on applications.** The page code we read on 28 Dec 2026 (form 414) files an application on one click on გაგზავნა. A declaration does ask "are you sure?" first.
+
 | Button | Where | What it does |
 |---|---|---|
 | **გადაგზავნა** | declaration, result page | files the declaration. **It sits exactly where "შემდეგ" (Next) was on the page before.** One more click on Next files it |
@@ -83,6 +86,13 @@ Leave these buttons to the person:
 | დადასტურება / უარყოფა | invoices | accepts or rejects an invoice |
 | შენახვა | information card, sub-users | changes the account |
 | X icon, წაშლა | saved drafts | deletes the draft |
+
+### In the browser built into the Claude desktop app
+Tried on 28 Dec 2026, look only. Reading works on all the pages above that we opened.
+- **Message boxes never appear there, and a yes/no question is answered "Cancel" by itself.** So a declaration cannot be sent or a draft deleted from that browser: the person does it in their own browser. We know this from the page's code and a harmless test question; we never pressed send. It is how that browser works today, not a lock. Never use it as a reason to click გადაგზავნა.
+- **Warnings are lost too,** for example "this declaration is for a future period". Read the top line of the form, and read the browser's console messages if you have a tool for it.
+- **Applications have no such question,** so გაგზავნა would file one there as well.
+- A narrow pane cuts off titles and columns. Ask the person to widen it.
 
 ## 3. Reading the tables
 - **Lists show only the last month or two.** Widen the date filter before saying that something does not exist. Yellow numbers on tabs count all items, also those the filter hides.
