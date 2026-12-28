@@ -6,6 +6,7 @@ A plugin that lets your own AI (Claude, and later ChatGPT) help you with **rs.ge
 
 ## What it does
 - **Check my rs.ge:** debts, fines, missing declarations, unread letters, coming deadlines.
+- **Look for money you may be missing, and traps:** overpaid property tax, refunds for past years, selling a home or car, reliefs, gifts, foreign software and VAT.
 - **Explain a letter or a fine:** what happened, why, what to do and by when.
 - **Prepare the monthly 1% declaration** of a small business from your figures.
 - **Find and fill an application:** it has a list of all 369 forms and what they ask for (residency, no-debt and income certificates, status changes, refunds, paying a debt in parts, cash registers, customs and more).

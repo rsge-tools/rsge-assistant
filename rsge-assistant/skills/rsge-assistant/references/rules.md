@@ -17,14 +17,17 @@ The rules behind single applications (debt in parts, renting a home, wrong recei
 | VAT, reverse-charge VAT | 15th of the next month | TC 168 |
 | LLC profit tax | 15th of the next month | TC 153(10) |
 | Yearly income return | law says "until 1 April": use **31 March** | TC 153(1) |
+| Private sale with a taxable gain (home, car, land, shares) | return and payment by the 15th of the next month, since 2024 | TC 153(12) |
+| Advance and correction e-invoices received | buyer confirms or rejects by the 10th of the next month, from 1 February 2027 | Order 380 of 10 Dec 2026 |
 | Individual property tax | return by 1 November, payment by 15 November | TC 205(12),(14) |
 | Company property tax | return and payment by 1 April | TC 205 |
 
 **Counting days (TC 3):** the count starts the day after the event. Days are calendar days unless the law says working days. A deadline on a Saturday, Sunday or public holiday moves to the next working day. Electronic filing and bank payment count until 24:00. Public holidays are in the Labour Code; early January has several, so name the last safe working day before them.
 
 ## 2. The 1% small business status
-- Tax base is gross income from a Georgian source, no costs deducted. The law works out the total tax in whole GEL, and under 1 GEL becomes zero (TC 67(2)); go by the figure the form shows. Foreign currency: National Bank rate of the day of the operation (TC 73(10)).
-- **1% up to 500,000 GEL a calendar year. 3% from the start of the month in which it is passed, until the end of that year** (TC 90(2)). Above it in two calendar years in a row: status ends from the next year (TC 89). For wine tourism and agrotourism the status limit is 700,000.
+- Tax base is gross income from a Georgian source, no costs deducted (TC 90(3)). **Work done in Georgia is a Georgian source even when the client and the money are abroad** (TC 104(1)(გ), read in the version of 28 October 2026), so it is ordinary 1% income and counts to the limits below. For a tax resident it stays Georgian income also while working from abroad, when the client is in another country than the person (TC 104(1)(გ.ზ)). Working in the client's own country: open (?), accountant.
+- The law works out the total tax in whole GEL, and under 1 GEL becomes zero (TC 67(2)); go by the figure the form shows. Foreign currency: National Bank rate of the day of the operation (TC 73(10)).
+- **1% up to 500,000 GEL a calendar year. 3% from the start of the month in which it is passed, until the end of that year** (TC 90(2)). Above it in two calendar years in a row, both with the status: it ends from the next year, and no new status in the year of the loss (TC 89, O999 18). For wine tourism and agrotourism the status limit is 700,000.
 - **File every month, zero included.** Since the February 2026 change a missing return is no longer treated as a zero return (O999 annex, Art. 15(2¹)). No official fixed fine for a missed zero month was found (?); some advisers say it is fined (S). The tax office may assess from its own data (TC 66¹).
 - Not 1% income, and not counted to 500,000: rent, interest, dividends, royalties, loans, gifts, inheritance, salary, gains on selling a home, car or securities. Since 1 February 2025 also construction services (codes 41.2, 42, 43) for a company or entrepreneur: 20% through the yearly return.
 - **Forbidden activities:** licensed or permitted activity (M1 taxi in Tbilisi is allowed), currency exchange, medical, architectural, legal, notary, audit, **consulting including tax consulting**, gambling, providing staff, excise goods. An official meaning of "consulting" for IT or marketing work was not found (?): accountant or hotline.
@@ -47,13 +50,13 @@ The rules behind single applications (debt in parts, renting a home, wrong recei
 - Services tied to real estate follow the property. Goods exports do count (TC 165(7)).
 - Proof to keep for foreign clients: contract with name and address, foreign registration or tax number, invoices, bank statements. (Common sense, no official list found.)
 - What rs.ge's automatic letter "above 90,000 GEL in 11 months" counts is not published. It may include foreign income.
-- **Reverse charge:** a Georgian business that buys services from abroad (software, adverts, freelancers) may owe 18% VAT even without being registered (TC 161, 165², 168(4)). Accountant.
+- **Reverse charge:** a Georgian business that buys services from abroad (software, adverts, freelancers) owes 18% VAT on them even without being registered, by the 15th of the next month (TC 161, 165², 168(4)); free only if the service is VAT-exempt. Details: `savings.md` 7. Accountant.
 - Leaving VAT: 12-month sales at or under 100,000 and a year since registration.
 
 ## 4. Other taxes, short
-- Yearly income tax 20%; home rented out to a tenant for living 5% (with a company as tenant it depends on the register: `rules-forms.md` 2); gain on a home or car 5% (TC 81).
+- Yearly income tax 20%; home rented out to a tenant for living 5% (with a company as tenant it depends on the register: `rules-forms.md` 2); gain on a home sold within 2 years or a car within 6 months 5%, later free; other things 20% within 2 years, later mostly free (TC 81, 82). Traps: `savings.md` 4.
 - LLC: 15% on distributed profit and some costs, plus 5% on dividends (TC 97, 98, 130).
-- Individual property tax: none, except land, when the family's income last year was 100,000 GEL or less (TC 206). For the 1% status only 25% of turnover counts as family income (TC 202(6)).
+- Individual property tax: none, except land, when the family's income last year was 100,000 GEL or less (TC 206). **Only for returns due in 2026 and later;** before that the limit was 40,000, with a low rate up to 100,000. For the 1% status only 25% of turnover counts as family income (TC 202(6)). Many have overpaid: `savings.md` 2.
 - Foreign bank account of an entrepreneur or company: tell rs.ge within 5 working days of opening (TC 43(2)).
 
 ## 5. Fines and interest
@@ -71,15 +74,15 @@ The rules behind single applications (debt in parts, renting a home, wrong recei
 | 288⁵ | hired person not in the register | 200 GEL a person |
 | 291 | duty broken, no other amount set | 100 GEL |
 
-Repeat = within 12 months (a lost cash register: 60 days). Understating by more than 100,000 GEL is a crime: lawyer. Limitation: 3 years from the end of the calendar year (TC 4).
+Repeat = within 12 months (a lost cash register: 60 days). Understating by more than 100,000 GEL is a crime: lawyer. Limitation: 3 years from the end of the calendar year; one more year for the office if the person files something for that period in the last year (TC 4(7)). That extra year does not help the person: `savings.md` 3.
 
 ## 6. Relief and appeal
-- Honest mistake or not knowing: the tax office, the dispute body or a court may cancel the sanction, they do not have to (TC 269(7)). The law names no separate form; the clear way is to ask for it in the appeal, inside the 30 days. It covers sanctions; that it removes interest was not found. Force majeure: none (269(5)).
-- Corrected return before the audit decision: no fine for the wrong data (269(6)).
+- Honest mistake or not knowing: the tax office, the dispute body or a court may cancel the sanction, they do not have to (TC 269(7)). The law names no separate form; the clear way is to ask for it in the appeal, inside the 30 days. It covers sanctions, not interest: in case 26400/2/2025 the Dispute Council cancelled the fine and left the tax and the interest. Force majeure: none (269(5)).
+- Corrected return before the audit decision: no fine for the wrong data (269(6)). But once an audit notice is delivered or posted on the user page, no return for that period can be filed (69(4)).
 - After an audit: half the fines if all the tax and half the fines are paid within 30 days and the amount is accepted. This gives up the dispute (269(11)).
 - A warning instead of a fine is possible only for 273, 281, 286(1), 286(11), 288⁵, 291, and not for a repeated breach (270(7)).
 - **Appeal: 30 calendar days from delivery**, to the Revenue Service (299). Decision in 20 days, up to 45 if paused. Then 20 days for the Dispute Council or court (305). In Georgian, with a copy of the decision (300). It does not stop collection (299(11)).
-- **Delivery of an electronic document (44):** when it is read. If it stays unread for 30 days the office can publish it, and it counts as delivered on the 20th day after that (for individuals also after two failed paper deliveries). An audit notice counts on the 30th day even if unread.
+- **Delivery of an electronic document (44):** when it is read. If it stays unread for 30 days the office can publish it, and it counts as delivered on the 20th day after publication. For an individual the office must first have tried twice to deliver it on paper. An audit notice counts on the 30th day even if unread.
 - After the deadline: only with new evidence, or proof that the delay was outside the person's control (299(6), (7), (10)).
 - Protocols under the Administrative Offences Code, not the Tax Code: 10 days (RS, disputes page).
 - Refund of overpaid tax: within 1 month of the request, asked for within 3 years, after later debts are covered (63, 4(8)). More: `rules-forms.md` 7.
@@ -92,5 +95,5 @@ Tax residency certificate: 20 working days free, 5 days 50 GEL, 1 day 100 GEL. F
 
 ## 9. Not known, do not guess
 - rs.ge's own rules about automated tools: none found, for or against.
-- Fine for a missed zero month; "consulting" for IT and marketing; land tax by town; pension contributions.
-- One site says invoices left unanswered on the 5th block other rs.ge services since October 2026 (S, not confirmed).
+- Fine for a missed zero month; "consulting" for IT and marketing; land tax by town.
+- One site says invoices left unanswered block other rs.ge services since October 2026 (S, not confirmed).

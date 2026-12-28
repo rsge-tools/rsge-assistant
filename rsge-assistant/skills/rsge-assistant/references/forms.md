@@ -42,7 +42,7 @@ A tick that says "I confirm" or "I agree" is a statement by the person. Read it 
 | **Small business status** (მცირე ბიზნესის სტატუსის მინიჭება, ავტო+) | 331 | activity, phone*, confirmation that the activity is allowed* | free online |
 | **VAT registration** (დღგ-ს გადამხდელად რეგისტრაციის შესახებ, ავტომატური+) | 55 | turnover by period, ground*, start date*, voluntary or mandatory* | no fee found |
 | **Refund of overpaid tax** (ზედმეტად გადახდილი ... თანხის დაბრუნება) | 128 | kind*, reason*, amount*, bank account*, activity*, phone*, consent to exchange bank data* | up to 1 month |
-| **Home rent at 5%** (საცხოვრებელი ფართობის გამქირავებელ პირთა რეესტრში მონაცემების შეტანა) | 589 | who rents it (person / company)*, address, cadastral code, tenant, contract end; proof of ownership and contract | free online, 2 working days. With a company as tenant: before the first payment |
+| **Home rent at 5%** (საცხოვრებელი ფართობის გამქირავებელ პირთა რეესტრში მონაცემების შეტანა) | 589 | who rents it (person / company)*, address*. For a company as tenant also proof of ownership and the contract. Cadastral code, tenant and contract end are optional boxes | free online, 2 working days. With a company as tenant: before the first payment |
 | **Debt in parts, no security** (… უზრუნველყოფის წარმოდგენის გარეშე …) | 572 | months 1 to 12*, date of first payment*, mobile* | up to 50,000 GEL; time not known |
 
 \* required
@@ -61,7 +61,7 @@ Conditions, limits, deadlines and what happens afterwards for debt in parts, hom
 
 ## Individual property tax (its own page, not an application)
 https://eservices.rs.ge/app/Declaration , return by 1 November, payment by 15 November. From an official 2026 video, not tried by us:
-1. "+ ახალი დეკლარაცია", choose the year and the family's income last year (up to 40,000 / 40,000 to 100,000 / over 100,000 GEL), or "განცხადება" when nothing is due this year.
+1. "+ ახალი დეკლარაცია", choose the year and the family's income of the year before, or "განცხადება" when nothing is due this year. For 2026 the boxes are up to 100,000 and over 100,000 GEL; for 2025 and earlier up to 40,000 / 40,000 to 100,000 / over 100,000. **Of 1% income only a quarter counts, and the form does not say so** (`savings.md` 2).
 2. Land: kind, place, area, relief. Other property: kind, place, market value, months owned. Buttons bring in last year's list. **Press the green + after each row**, or it is not counted.
 3. Compare with "პირადი ქონება" (General information): sold or new property is the usual mistake.
 4. The person presses send and confirms with "დიახ".

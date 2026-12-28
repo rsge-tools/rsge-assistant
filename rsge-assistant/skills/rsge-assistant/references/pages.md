@@ -104,6 +104,8 @@ Tried on 28 Dec 2026, look only. Reading works on all the pages above that we op
 - **Notices** load more as you scroll. General news has no number. Personal letters have a number (№). Reading the whole page's text can include the bodies of letters: take a screenshot of the list, or read only titles and dates, until the person agreed to open them.
 - **Violations** list has no amounts. Those are on the account card.
 - **Declarations register** (decl.rs.ge, second tab) is empty until you press refresh at the top right, and shows 20 rows a page.
+- **Property tax returns** (/app/Declaration): the list shows the last two years, so widen "პერიოდი" for older ones. Click a row to read the return: income box, family or individual, land, other property, total. Two rows for one year are the first return and its correction; the later one counts. "დაზუსტება" starts a correction (not tried by us, so ask first), "გადახდა" pays, "ბეჭდვა" prints.
+- **"პირადი ქონება"** shows what the person owns today, homes, land and cars on three tabs, without the dates for homes and land. Ask since when.
 - The property tax payment page shows the yearly charge even when nothing is owed. Compare with the account card, or the person pays twice.
 
 ## 4. Declarations site (decl.rs.ge)
@@ -120,6 +122,7 @@ Tried on 28 Dec 2026, look only. Reading works on all the pages above that we op
 |---|---|
 | Small business, monthly | 1 page, then result |
 | Withholding and salary, monthly | 1 kind of payer; 2 annex A: each person paid; 3 annex D: private use of the company car; 4 annex E: payments not taxed at source; 5 main part, calculated; result |
+| Income tax on supply of property/asset, monthly | for a private person who sold something with a taxable gain (`savings.md` 4); in the monthly list, not opened by us |
 | Reverse-charge VAT, monthly | 1 foreign supplier, service, date, amount; 2 totals; 3 foreign goods; 4 to 7 the rest; result |
 | Yearly income tax | opens on last year. Annexes: A micro business; B other income (kind, amounts, relief, rate); C salary from diplomatic organisations or free zones; D loans, with a tick if none; result |
 

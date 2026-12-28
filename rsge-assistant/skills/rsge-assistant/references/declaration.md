@@ -6,7 +6,7 @@ This guide fits a person who keeps books on the cash method and is not registere
 
 ## 1. Collect
 - Which month. Never a month that is not over.
-- **Is it already late?** If the 15th has passed, say so in the first line, with the cost so far: 5% of the tax (10% when more than 2 months late) plus 0.05% of the tax a day, counted from the 16th up to and including the day of payment. No tax, no fine. File today, pay today.
+- **Is it already late?** If the 15th has passed, say so in the first line, with the cost so far: 5% of the tax (10% when more than 2 months late) plus 0.05% of the tax a day, counted from the 16th up to and including the day of payment. No tax, no fine. File today, pay today. A violation protocol (ოქმი) may follow, and the fine can take weeks to show on the account card: pay the tax now, and the fine when the card shows it.
 - Income of that month: bank statement, invoices, list, or numbers in chat. For every line: date received, amount, currency, how it was paid (cash register, POS terminal, bank transfer, other), who paid if known.
 - Leave out and list separately for the person to confirm: own transfers between accounts, loans, refunds, gifts. Rent, dividends, interest and salary are not 1% income. Rent from a home let to live in is taxed at 5% through the yearly return, due by 31 March; other rent at 20% (`rules.md`). Construction work for a company or entrepreneur is taxed at 20% since 1 February 2025.
 - Salaries paid since 1 January, if they have staff.

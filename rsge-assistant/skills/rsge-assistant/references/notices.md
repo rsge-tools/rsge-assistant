@@ -3,7 +3,7 @@
 The person wants to know which letters matter. Most are general news.
 
 ## Opening a letter can start a clock
-By law (Tax Code Art. 44) an electronic document counts as delivered when the person reads it, and the 30 days for an appeal run from delivery. rs.ge records the time a letter is read. Not reading does not help: after 30 days unread the tax office can publish it, and it then counts as delivered anyway.
+By law (Tax Code Art. 44) an electronic document counts as delivered when the person reads it, and the 30 days for an appeal run from delivery. rs.ge records the time a letter is read. Not reading does not help: after 30 days unread the tax office can publish it, and 20 days later it counts as delivered anyway (for an individual only after two failed tries on paper).
 
 So:
 - **Already read**: read freely.
