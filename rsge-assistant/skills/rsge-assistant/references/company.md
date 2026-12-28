@@ -10,7 +10,7 @@ No mark = read in the official text. (?) = our reading or not settled: say so. *
 ## 1. Questions and dates
 This guide finds the usual traps and forgotten money. It is no audit of the books: for anything above about 1,000 GEL send the person to their accountant with the finding. VAT: `vat.md`.
 
-Ask at most four that fit:
+Ask what fits, before the answer and with answers to click (`questions.md`):
 
 | Ask | Section |
 |---|---|
@@ -18,7 +18,7 @@ Ask at most four that fit:
 | How much cash do the books show today, and could you put it on the table? | 6 |
 | Has the company lent money to you, a relative or anyone abroad? Was any of it paid back? | 4 |
 | Of every 100 GEL you sell, how much is left, and do you take it out? | 2 |
-| What did the company pay without papers, for you personally, or to people with micro status? | 3 |
+| What did the company pay without papers, for you personally, or to people with micro status? Does it buy goods from private people? | 3 |
 | Did you put your own money in, and what paper says so? Is there profit from before 2017? | 5 |
 | Did you send the yearly financial statement (reportal.ge)? | 8 |
 | Does the company own a car, equipment, a building or land? Who drives the car? | 7, 9 |
@@ -26,6 +26,7 @@ Ask at most four that fit:
 | Date | What |
 |---|---|
 | **31 December 2026** | unpaid pension fines fall away if everything is paid (section 7); last safe day to correct returns of 2023, for example for repaid loans or guest costs (?) |
+| **31 January 2027** | first electronic purchase acts: goods bought from private people in December 2026 (`farms.md` 4). Then the last day of each month for the month before |
 | 15th of each month | profit tax, salary and pension, VAT |
 | 1 April | company property return; tax on property for last year |
 | 1 June, 15 June | notice of a much lower property tax; the advance for this year |
@@ -40,10 +41,11 @@ Ask at most four that fit:
 ## 3. Costs taxed like a dividend
 In the month they are paid, also when the company makes a loss: cost / 0.85 x 15% (TC 98², 98³).
 - costs without papers, and private costs of the owner
-- **services** from somebody with **micro** status always, **goods** from them only without a waybill or the official purchase document; purchases from somebody whose activity is under a fixed tax (not the 3% kind)
+- **services** from somebody with **micro** status always, **goods** from them only without a waybill or purchase act; purchases from somebody whose activity is under a fixed tax (not the 3% kind)
 - loan interest above 24% a year, except banks and microfinance
+- **goods bought from any private person without a waybill or invoice: from 1 December 2026 they need an electronic purchase act on rs.ge** by the last day of the next month. December 2026: by 31 January 2027 (`farms.md` 4)
 - gifts, and goods missing in the stock count
-- advances and loans to firms in low-tax countries and to tax-exempt persons; they come back when the goods arrive
+- advances and loans to firms in low-tax countries and to tax-exempt persons, also to a company in a **free industrial zone** (`free-zones.md` 5); they come back when the goods arrive
 
 **Guests, client dinners, souvenirs:** free up to 1% of **last** year's income, only the part above is taxed. If last year's costs were higher than the income: 1% of the costs. In the first year: 1% of this year's costs. Income 300,000, dinners 4,000: tax on 1,000 = 176 GEL, not 706. Tax paid on costs inside the limit can be corrected for 3 years.
 
@@ -88,13 +90,18 @@ Up to 1% of the average book value of equipment, vehicles, buildings and unfinis
 - A new company pays no advance in its first year.
 - About 22 January 2027 a procedure starts in which the office itself can charge land tax from the registers, also to companies (order 400 of 23 December 2026).
 
+**Paid too much in past years,** for example on farm machines (`farms.md` 7): correct the returns of the last 3 years, the oldest first and before 31 December, then ask for the money (`savings.md` 3).
+
 ## 10. Special statuses: what they do not free
 | Status | Gives | Catch |
 |---|---|---|
 | Virtual zone person (IT) | no profit tax on software it created and sold abroad | the 5% on dividends and the full salary tax stay; support, design or sales in Georgia are taxed at 15% |
-| International company | profit 5%, salary 5%, dividend 0 | 2 years of experience, only listed work, up to 2% side income; other work ends the status back from 1 January of the same year |
+| International company | profit 5%, salary 5%, dividend 0 | 2 years of experience, only listed work, up to 2% side income; other work ends the status back from 1 January of the same year; may not be set up in a free industrial zone |
 | Innovative start-up, since 2025 | salaries free up to 10,000 GEL a month per person in years 1 to 3 | needs 100,000 GEL from a fund or a 150,000 GEL state grant; ends a virtual zone status |
-| Mountain settlement enterprise | 10 years without profit and property tax | making things there, not trade or services |
+| Mountain settlement enterprise | 10 years without profit and property tax | making things there, not trade, not services except those the Government lists, and no work that needs a licence or permit |
+| Free industrial zone company | no profit, dividend or property tax on goods work inside the zone | services for foreign clients and goods that never enter the zone are taxed as usual: `free-zones.md` |
+| Special trade company | no profit tax on foreign goods sold out of a customs warehouse | founded only for this; no import for resale, no Georgian goods, no own warehouse |
+| Free tourist zone (hotels) | was free of profit and property tax | ended on 1 January 2026 |
 
 Only an overview. The conditions change, so read the law or ask an accountant before applying.
 
@@ -105,4 +112,4 @@ Only an overview. The conditions change, so read the law or ask an accountant be
 - Selling the share: free of income tax for a private owner after 2 years (`savings.md` 4). Debts stay in the company.
 
 ## 12. Not known, do not guess
-Whether the 300 GEL pension fine is per case, month or worker. The fine for a missing zero return of a VAT-registered company. How often the smallest companies are fined for the financial statement. Free industrial zones, transfer pricing, bankruptcy and labour law are not covered.
+Whether the 300 GEL pension fine is per case, month or worker. The fine for a missing zero return of a VAT-registered company. How often the smallest companies are fined for the financial statement. Transfer pricing, bankruptcy and labour law are not covered.

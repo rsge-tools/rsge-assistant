@@ -8,7 +8,7 @@ No mark = read in the official text. (?) = our reading or not settled: say so. *
 1 Questions and dates · 2 Tax resident or not · 3 Work for clients or an employer abroad · 4 Right to work · 5 Letting a flat as a non-resident · 6 Property tax · 7 Tax kept back in Georgia · 8 Paying a person from abroad · 9 Taxed in two countries · 10 Residency certificate and the wealthy route · 11 Moving here, pension, leaving
 
 ## 1. Questions and dates
-Ask at most four that fit. Tax residency and a residence permit are two different things.
+Ask what fits, before the answer and with answers to click (`questions.md`). Tax residency and a residence permit are two different things.
 
 | Ask | Section |
 |---|---|

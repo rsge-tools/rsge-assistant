@@ -29,8 +29,8 @@ Calculate with a code tool if you have one. Round each line to 2 decimals.
 | 18 | cash through the cash register |
 | 19 | POS terminal |
 | 20 | bank transfers and other non-cash, without POS |
-| 21 | other: barter, receipt-equivalent documents (ჩგდ) |
-| 25 | relief, a list. "არ ვსარგებლობ" (none) is already chosen |
+| 21 | everything not in 18 to 20: barter, receipt-equivalent documents (ჩგდ), cash that did not go through a cash register (?) |
+| 25 | relief, a list. "არ ვსარგებლობ" (none) is already chosen. The part of box 17 that is free under TC 82 goes here, for example **own farm produce** (`farms.md` 2). We have not seen how the list words it: read the choices with the person |
 | 26 | calculated: (17 minus 25) x 16. The law works in whole GEL, so the form may drop the tetri |
 | 27, 28 | share for Adjara or Abkhazia. Leave as they are unless the business works there |
 | 29 | salaries paid since 1 January |

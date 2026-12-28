@@ -6,8 +6,10 @@ A plugin that lets your own AI (Claude, and later ChatGPT) help you with **rs.ge
 
 ## What it does
 - **Check my rs.ge:** debts, fines, missing declarations, unread letters, coming deadlines.
+- **Questions first, with answers to click:** it looks, asks only what rs.ge does not show (when did you buy the car, what did your family earn), and then gives one clear result. You can skip any question.
 - **One clear report, always in the same layout:** what to do and by when, money you may get back, what was checked, next dates.
-- **Look for money you may be missing, and traps:** overpaid property tax, refunds for past years, selling a home or car, reliefs, gifts, foreign software and VAT. Also the usual traps for small companies, VAT payers and foreigners in Georgia.
+- **Property tax year by year:** which box you ticked, what you paid, and whether it was too much. If so, it prepares the correction and the refund request with you.
+- **Look for money you may be missing, and traps:** overpaid property tax, refunds for past years, selling a home or car, reliefs, gifts, foreign software and VAT. Also the usual traps for small companies, farms, VAT payers, free industrial zones and foreigners in Georgia, and land tax rates by municipality.
 - **Explain a letter or a fine:** what happened, why, what to do and by when.
 - **Prepare the monthly 1% declaration** of a small business from your figures.
 - **Find and fill an application:** it has a list of all 369 forms and what they ask for (residency, no-debt and income certificates, status changes, refunds, paying a debt in parts, cash registers, customs and more).
@@ -21,11 +23,24 @@ Anthropic, the maker of Claude, [strongly advises against](https://claude.com/do
 
 ## Install in Claude
 1. Open https://claude.ai/customize/plugins, press **Add**, then **Add marketplace**.
-2. Enter `rsge-tools/rsge-assistant` and choose **rsge-assistant**.
-3. For work inside rs.ge, open the browser built into the Claude desktop app and sign in to rs.ge there yourself. A declaration cannot be sent from that browser: the assistant saves the draft, and you send it from your own browser. The **Claude in Chrome** extension is the second choice. Both need a paid Claude plan. Without a browser the assistant still explains, calculates and tells you what to click.
-4. Write: *What can you do on rs.ge?* It shows a numbered list, and you pick a number. Or start at once: *Check my rs.ge.*
+2. Put the **whole** name in the **URL** field, with the part before the slash, and press **Sync**:
 
-In Claude Code: `/plugin marketplace add rsge-tools/rsge-assistant`, then `/plugin install rsge-assistant@rsge-tools`.
+   ```text
+   rsge-tools/rsge-assistant
+   ```
+
+   No field to type in? Choose **Add from a repository** first.
+3. Choose **rsge-assistant** in the list and press **Add** (some versions of the app say **Install**). It then works in chats and in Claude Code, on every plan. In a company account the owner may have switched this off.
+4. For work inside rs.ge, open the browser built into the Claude desktop app and sign in to rs.ge there yourself. A declaration cannot be sent from that browser: the assistant saves the draft, and you send it from your own browser. The **Claude in Chrome** extension is the second choice; if it is not connected, the assistant offers the built-in browser. Both need a paid Claude plan. Without a browser the assistant still explains, calculates and tells you what to click.
+5. Write: *What can you do on rs.ge?* It shows a numbered list, and you click or write a number. *Which version are you?* tells you whether yours is the newest. Or start at once: *Check my rs.ge.*
+
+**In Claude Code, one line:**
+
+```text
+/plugin install rsge-assistant --marketplace rsge-tools/rsge-assistant
+```
+
+It stays on that computer. Older versions of Claude Code need two steps: `/plugin marketplace add rsge-tools/rsge-assistant`, then `/plugin install rsge-assistant@rsge-tools`.
 
 ## Privacy
 See [PRIVACY.md](PRIVACY.md). In short: the plugin is only text files. It has no server and sends nothing to its makers.

@@ -13,7 +13,8 @@ Checked in Anthropic's help pages on 28 December 2026. Apps change: trust what t
 
 - **Built-in first,** because the AI sees less of the person's life there.
 - **Chrome** when rs.ge is already open in it. Suggest a separate Chrome profile without email, bank and health accounts.
-- **ChatGPT:** @Chrome. We have not tried it on rs.ge.
+- **ChatGPT** (read in OpenAI's help pages on 28 December 2026): the desktop app for Windows and Mac has a built-in browser, opened from the toolbar or with Ctrl+Shift+B. It is separate from the person's own browser, and they sign in there. @Chrome uses their own Chrome through an extension. OpenAI does not say whether yes/no questions of a page work in the built-in one, so the person sends a declaration from their own browser.
+- **One of the two is missing:** offer the other, start after a yes (`SKILL.md`, "Which browser").
 - **No browser** for a person who prefers not to give an AI access, for a plan without a browser, and always for the data of an accountant's clients.
 
 **The warning to pass on.** Anthropic strongly advises against using either browser to manage or act on sensitive information, such as financial accounts, medical information or other people's personal data (https://claude.com/docs/cowork/built-in-browser). It is advice, not a ban, and it does not name tax sites. An rs.ge account shows debts, payments and income, so say it and let the person decide.

@@ -8,7 +8,7 @@ No mark = read in the official text. (?) = our reading or not settled: say so. *
 1 How to use this · 2 Property tax · 3 Getting back money from past years · 4 Selling a home, car, land, shares · 5 Salary reliefs · 6 Gifts, foreign income, crypto · 7 The 1% business · 8 Paying people, and being paid · 9 Parcels, travel, cars · 10 New dates
 
 ## 1. How to use this
-Do not read the list out. Ask the questions below that fit the person, at most four at a time, and open a section only when an answer points to it.
+Do not read the list out. Ask the questions below that fit the person, with answers to click (`questions.md`), and open a section only when an answer points to it.
 
 | Ask | Section |
 |---|---|
@@ -27,7 +27,7 @@ For every hit give four things: what the rule says, what it is worth in GEL (as 
 
 **A correction can cost money too.** Before you suggest one, collect all the facts it depends on, and compare the return with what the registries show. If the new count makes the person owe more, say so plainly: a mistake has to be corrected in both directions (TC 69(1)). Never help to leave something out. Never promise a refund: say "it looks like", and let the person send it.
 
-**More for special cases:** company or its owner `company.md` 1 · registered for VAT or near the limit `vat.md` 1 · foreigner, or living or earning abroad `foreigners.md` 1.
+**More for special cases:** company or its owner `company.md` 1 · registered for VAT or near the limit `vat.md` 1 · foreigner, or living or earning abroad `foreigners.md` 1 · farm, or buying from farmers and other private people `farms.md` 1 · free industrial zone `free-zones.md` 1.
 
 ## 2. Property tax of individuals
 **Who pays.** On a home, building, car, yacht or aircraft: only a family whose income in the year before was over the limit. Then 0.8 to 1% of the market value of **everything**, not of the part above the limit. Land is separate, see below. (TC 202(5), 206(1))
@@ -45,8 +45,9 @@ The new limit came with law 1874 of 30 September 2026 and covers returns due in 
 - **Family** = spouse and minor children always. Parents, adult children, brothers and sisters only if they live permanently in the same household, and the taxpayer says who does (TC 8(16)). Wedding year: own income before the wedding plus joint income after it (guide N1432).
 - **Georgian citizens who live abroad and are not tax residents:** only their income from Georgia counts (TC 202(7)). A salary abroad stays out.
 - **Counts:** gross salary, rent, interest, dividends, profit, even when tax was already taken. Whether tax-free income such as foreign dividends counts is not settled; the wording points to yes (?). **Does not count:** gifts and inheritance from family, the sale of a home owned over 2 years, micro and fixed-tax income (TC 202(7)).
+- **Value:** the market value at the end of the year before the return (TC 202(5)); for a car or flat a price of similar ones for sale. The old return shows what was used. **Rate over the limit:** `land-rates.md`, column Home. For the group 40,000 to 100,000 of older years the form sets it (0.05 to 0.2%).
 - **Cars count, and only the months of ownership.** A month counts if the person owned the thing on the 15th (TC 202(9), O996 91). Things sold during the year still belong in the return.
-- **Land has no income limit.** Whoever owns it on 1 April pays for the year. Up to 5 hectares of farm land owned since 1 March 2004 is free, and so is a highland resident's land in the highland place, but not land that is rented or lent to somebody (TC 203, 206).
+- **Land has no income limit.** Whoever owns it on 1 April pays for the year; so do people who use state land or land of a dead relative (`land-tax.md` 4). Up to 5 hectares of farm land that were already the person's own on 1 March 2004 are free, and so is a highland resident's land in the highland place, but not land that is rented or lent to somebody (TC 203, 206).
 - **No new return means the same charge again.** The office copies last year's amount. If nothing is due any more, tell them by 1 November with form V-04 (TC 205(13), O996 92); on the property tax page this should be the choice "განცხადება" (?). After that date file a return, which then counts as a correction. One wrong year repeats itself.
 
 **Worked example.** Turnover 120,000 with the 1% status, spouse without income, home and car worth 230,000, box "over 100,000" ticked: 1% = 2,300 GEL paid in November 2025. Right count: 30,000, so nothing was due. With a spouse's gross salary of 30,000 the count is 60,000: at most 460 GEL due, so at least 1,840 back.
@@ -72,13 +73,21 @@ How to do it: the person opens the old return on the property tax page and press
 | November 2026 | 31 December 2029 |
 
   The dates are our reading for property tax. Close to a last day, send the correction first and the refund request (form 128) the same day, with one sentence that it comes from this correction. Form 128 asks for an overpayment that is already on the card, and how fast a correction shows there is not known (?). If the request is refused for that reason, a new one is allowed. The correction is the part that must not be late.
+- **From find to refund,** the order of work. Say it in one breath, then do it one step at a time:
+  1. Ask what is missing: the family's income of that year, homes, cars and land owned then (section 2, the five checks). Work out the right box and the new tax, and show old, new and difference.
+  2. Could it cost more instead (a missing home, a family over the limit)? Say so first, with the sum. Then the person decides.
+  3. After a yes: open the old return, "დაზუსტება", change only what is wrong, read all boxes back, stop before "გაგზავნა". They check and send. **A year without a return, where the office copied the old sum:** a new return for that year does the same job, it counts as a correction (TC 205(13)(ბ)). If the page does not offer that year, stop and call the hotline.
+  4. Look at the account card until the lower tax shows. Is a year close to its last safe day, do step 5 on the same day.
+  5. Ask what they want: leave the money there, and it pays the next taxes by itself, for example the monthly 1%; or to their own bank account with form 128 (`rules-forms.md` 7). Prepare the form, they send it.
+  6. Look at the other years: the same wrong box usually stands there too.
+  No browser: the same steps as clicks and texts for them.
 - A correction made before the office announces an audit brings no fine for the wrong data (TC 269(6)). If tax was missing, interest of 0.05% a day still runs on it. During an audit no correction can be filed (TC 69(4)). For a period already audited the office decides whether to accept it (TC 69(3)).
 - **An old overpayment is deleted.** On 1 January the office clears an overpayment whose 3 years are over if nothing happened on the card in the last 3 years (M13446 4(20)). A zero return is not something happening. So look at the year an overpayment comes from, not only at the amount.
 
 ## 4. Selling a home, car, land, shares
 - **Return and payment by the 15th of the next month,** not next March, when a private sale brings a taxable gain. Since 1 January 2024 (TC 153(12)). It is a monthly declaration on decl.rs.ge, "income tax on supply of property/asset", not an application. The date on the document counts, not the registration. Missed it: 5% of the tax up to 2 months late, then 10%, plus interest.
-- **Home with its land:** free when owned over 2 years, otherwise 5% of the gain. Having rented it out does not matter. **Car:** free after 6 months, otherwise 5%. **Land, shop, shares, other things:** free after 2 years, otherwise 20% (TC 81, 82(1)). This is income tax only: a **shop, office or garage building** can also bring 18% VAT, even in one private sale (`vat.md` 8).
-- Traps at 20%: a shop or other thing used in business, renting out included, unless 2 years have passed since that ended; a hotel room; the right to a flat that is not finished yet, passed on under a preliminary contract (public rulings 143 and 175 of 2026).
+- **Home with its land:** free when owned over 2 years, otherwise 5% of the gain. Having rented it out does not matter. **Car:** free after 6 months, otherwise 5%. **Land, shop, shares, other things:** free after 2 years, otherwise 20%, but see the traps (TC 81, 82(1)). This is income tax only: a **shop, office or garage building** can also bring 18% VAT, even in one private sale (`vat.md` 8).
+- Traps at 20%: a shop, land or other thing used in business, renting out and growing crops for sale included, however long it was owned, unless 2 years have passed since that ended; a hotel room; the right to a flat that is not finished yet, passed on under a preliminary contract (public rulings 143 and 175 of 2026).
 - A gift from, or an inheritance after, a spouse, child or parent brings the earlier owner's time with it. Repairs with documents raise the purchase price, so keep the papers.
 - Check the dates **before** signing: some weeks can be worth the whole tax. People who build or trade as a business have other rules.
 
@@ -138,9 +147,10 @@ How: application for the certificate on rs.ge, which goes to **one** employer. P
 | Date | What |
 |---|---|
 | **31 December 2026** | last safe day for corrections and refund requests from 2023 (section 3); employers: unpaid fines about pension contributions missed since 1 May 2025 fall away if all contributions and interest are paid (`company.md` 7); VAT payers: quick refund of a credit, VAT on purchases of 2023 (`vat.md`); cheap excise for 2020 cars; report unused receipt-equivalent documents (`rules-forms.md` 10) |
+| **31 January 2027** | companies and 20% entrepreneurs: first electronic purchase acts, for goods bought from private people in December 2026 (`farms.md` 4) |
 | 1 January 2027 | foreigners with an active registration in the labour database on 1 March 2026 need the right to work and the permit. **For other self-employed foreigners fines are possible since 1 May 2026.** Work only for clients outside Georgia is not covered (`foreigners.md` 4). Migration law: lawyer |
 | 15 January 2027 | December returns. Tax offices are mostly closed from 1 to 10 January, so ask questions before that |
 | **1 February 2027** | the buyer must confirm or reject advance and correction e-invoices by the 10th of the next month. Everything open that day: by 10 February. No fine was found (Order 380 of 10 December 2026) |
-| 1 January 2028 | planned end of several reliefs: small parcels, farmers' own produce, short-term letting at the fixed tax |
+| 1 January 2028 | planned end of several reliefs: small parcels, private farmers' own produce and farm wages, short-term letting at the fixed tax |
 
 **Out of date on other sites:** "parcel limit 900 GEL" (only proposed); "automatic refund of the 3,000 and 6,000 relief from 2027" (moved to 2028); "property tax from 40,000" (now 100,000); "cash register also for card payments" (a bill, not in the law on 28 December 2026).

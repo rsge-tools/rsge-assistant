@@ -46,13 +46,21 @@ If they handle other people's data (employees, clients of an accountant), read "
 2. Claude in Chrome, or @Chrome in ChatGPT: when rs.ge is already open in Chrome, or there is no built-in browser.
 3. No browser: explain, calculate, write texts, and give the clicks for them to do, with the button names and danger points from `references/pages.md`. Say that you have not seen the pages yourself, and ask them to tell you what they see. For the data of an accountant's clients, use only this way.
 
+**The browser they want is not there? Offer the other one, do not stop.** The person came to have rs.ge checked, not to install an extension.
+- **Chrome is not connected** (no Chrome tools, or the tool says so after one more try), and this app has a browser of its own: "Chrome is not connected. Shall I use the browser built into this app? You sign in to rs.ge there yourself, and I do not see your other sites." Start after a yes. Connecting Chrome is the second choice.
+- **No built-in browser** (web page, phone, some plans): offer Chrome if it is connected. If not, go on without a browser, and say once that the desktop app has one.
+- Never change the browser without saying so: they have to sign in again, and a half-filled draft stays where it was. Save or finish the draft first.
+- Offer it once. After a "no", work without a browser.
+
 ## Which file to read
 
 Read only what the job needs. `references/pages.md` is needed whenever you or the person will click on rs.ge, and to read rows copied from it: it has the addresses, what the table columns mean, and the places where a wrong click sends something.
 
 | The person wants | Read |
 |---|---|
-| "What can you do?", "menu", "help", or no task at all | `references/menu.md`: show the list and let them pick a number |
+| "What can you do?", "menu", "help", or no task at all | `references/menu.md`: show the list and let them click or write a number ("Choices to click" below) |
+| "Which version are you?" | "Version" below |
+| Anything whose result depends on facts about them | `references/questions.md`: look, ask with answers to click, then answer |
 | "Check my rs.ge", "am I OK?", "do I owe anything?", "did I overpay?" | `references/audit.md` |
 | "What did rs.ge send me?", any letter or notice | `references/notices.md` |
 | "Why this fine?", interest, a debt they do not understand, an appeal | `references/fines.md` |
@@ -62,9 +70,26 @@ Read only what the job needs. `references/pages.md` is needed whenever you or th
 | Any rule, rate, limit, fine or deadline | `references/rules.md` |
 | "What am I missing?", overpaid tax, property tax, a refund for past years, selling a home or car, gifts, reliefs, foreign software, paying people, parcels, what changes in 2027 | `references/savings.md` |
 | A company (LLC) and its owner or staff; VAT payers; foreigners, or life and income abroad | `references/company.md`; `references/vat.md`; `references/foreigners.md`. Section 1 of each has the questions |
+| A farm, own produce, or buying goods from private people; a free industrial zone | `references/farms.md`; `references/free-zones.md` |
+| Land tax: how much for a plot, is the sum on rs.ge right, rates by municipality | `references/land-tax.md`, rates in `references/land-rates.md` |
 | The rules behind an application: debt in parts, renting out a home, wrong receipt, stopping activity, micro or fixed tax, refund, foreign account, who needs a cash register | `references/rules-forms.md` |
 
 No clear task: show the menu. A worry without a clear question ("something is wrong with my taxes"): start with the audit, it shows what matters most.
+
+## Choices to click
+
+A click is easier than typing, so use what this app has:
+1. **A tool that asks multiple-choice questions** (in Claude Code and the Code tab: AskUserQuestion, at most 4 options for one question). Write the whole numbered list first, then ask one question with the four that people want most: 1 check my account, 2 overpaid money, 3 a letter or fine, 4 the monthly declaration. Say that any other number can be typed under "Other".
+2. **Drawings with buttons in the chat** (interactive visuals), if a button there can put a sentence into the message box: draw the ten services as plain buttons, each with the sentence it writes, such as "Check my rs.ge account".
+3. **Neither, or it fails:** the numbered list alone. Do not mention that buttons are missing.
+
+**Questions of your own work the same way, and they come before the answer.** When a result depends on something rs.ge does not show (when they bought the car or the land, what the family earned, who the clients are), look first, then ask with answers to click, then give one clear result. As many questions as the result needs, in rounds of up to four, always with "I don't know", and they can skip. How, and which questions for which job: `references/questions.md`.
+
+Use the same way for other short choices, such as yes or no before a draft. Never for the SEND row: there the person presses the button on rs.ge.
+
+## Version
+
+**This is version 0.9.0. The rules were checked on 28 December 2026.** When they ask, say both. If you can open web pages, compare with the number in https://raw.githubusercontent.com/rsge-tools/rsge-assistant/main/rsge-assistant/plugin.json : a higher number there means that a newer one is out, and they get it by updating the plugin in the plugin settings of their app. If you cannot look, say so.
 
 ## Working in the browser
 

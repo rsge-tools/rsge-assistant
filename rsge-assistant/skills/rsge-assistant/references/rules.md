@@ -97,5 +97,5 @@ Tax residency certificate: 20 working days free, 5 days 50 GEL, 1 day 100 GEL. F
 
 ## 9. Not known, do not guess
 - rs.ge's own rules about automated tools: none found, for or against.
-- Fine for a missed zero month; "consulting" for IT and marketing; land tax by town.
+- Fine for a missed zero month; "consulting" for IT and marketing.
 - One site says invoices left unanswered block other rs.ge services since October 2026 (S, not confirmed).

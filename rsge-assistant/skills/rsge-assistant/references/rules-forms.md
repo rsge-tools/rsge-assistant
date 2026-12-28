@@ -100,7 +100,7 @@ Not for VAT payers. The person must be a registered entrepreneur. Each calendar 
 
 ## 10. Who needs a cash register
 - Anyone in business who takes **cash** from customers. The 1% status is no exception (TC 259, RS).
-- Not needed: when a tax invoice is issued for that sale; micro business and fixed tax work; a person without workers selling own farm produce; vending machines; carried street goods; newspapers; work at the customer's place with a receipt-equivalent document (ჩგდ) (TC 259(4)).
+- Not needed: when a tax invoice is issued for that sale; micro business and fixed tax work; a private person without workers selling own farm produce or goods made from it, such as wine or cheese; vending machines; carried street goods; newspapers; work at the customer's place with a receipt-equivalent document (ჩგდ) (TC 259(4)).
 - Fines: none, not used, or a receipt too low = 200 GEL each time. **Three in one calendar year end the 1% status** from 1 January of that year (TC 89). Lost register: 3,000 GEL, again within 60 days 6,000 (TC 281(7), (8)). First time without one, the inspector may give 2 working days to fix it.
 - Broken register: stop taking cash and tell the office (O994 20).
 - Receipt-equivalent documents: report used, cancelled or lost ones by the 10th of the next month (O994 21(13)). **Unused ones held on 1 December 2026: report the stock by 1 January 2027** (O994 84(10)). That is a public holiday, so do it by 31 December.

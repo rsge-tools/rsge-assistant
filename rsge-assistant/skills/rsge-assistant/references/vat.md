@@ -8,7 +8,7 @@ No mark = read in the official text. (?) = our reading or not settled: say so. *
 1 Questions and dates · 2 Near the limit · 3 New VAT payer · 4 VAT you can take back · 5 Refund of a VAT credit · 6 Foreign sellers · 7 Invoices · 8 Selling a building or a business · 9 Leaving VAT · 10 Fines
 
 ## 1. Questions and dates
-Ask at most four that fit. A VAT payer files every month by the 15th, companies also for months without sales. This guide finds the usual gaps; a full VAT check needs an accountant.
+Ask what fits, before the answer and with answers to click (`questions.md`). A VAT payer files every month by the 15th, companies also for months without sales. This guide finds the usual gaps; a full VAT check needs an accountant.
 
 | Ask | Section |
 |---|---|
