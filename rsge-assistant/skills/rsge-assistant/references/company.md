@@ -63,7 +63,7 @@ In the month they are paid, also when the company makes a loss: cost / 0.85 x 15
 - **The owner's own contribution** comes back without tax when a share is bought back or the company closes, up to what was really paid in.
 - **A loan from the owner to the company** can be repaid; it is a debt, not profit (?). It needs a contract and a bank transfer from the day the money goes in.
 - **Dividend from one Georgian LLC to another:** no 15%, no 5%.
-- **Profit of 2008 to 2016** already bore 15%: this old tax is credited when it is paid out now. The 5% stays.
+- **Profit of 2008 to 2016** already bore 15%: this old tax is credited when it is paid out now. How much: `profit-return.md` 5; ask for the old figures first. The 5% stays.
 
 ## 6. The cash box: one of the most common disputes
 Cash that is in the books but not in the till counts as **salary of the director**. The office calls 10% of the month's cash income plus 10% of its cash spending reasonable; the tax is 25% of the rest, plus fine and interest (order 22708, annex 9). Example: books 60,000, till empty, reasonable 3,500: tax 14,125 GEL. If the stock count finds more real cash than the reasonable sum, the counted cash is used instead.

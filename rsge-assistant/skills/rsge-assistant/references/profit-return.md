@@ -16,7 +16,7 @@
 
 ## 2. Collect
 Ask for the month, then what happened in it, with answers to click where possible (`questions.md`). Bank statement and cash book of the month help.
-1. Dividend paid to the owners: how much, on which day, to a person, a foreign company or a Georgian LLC?
+1. Dividend paid to the owners: how much, on which day, to a person, a foreign company or a Georgian LLC? From the profit of which years? **If from 2008 to 2016, ask for the three sums in section 5 before giving a total.**
 2. Private purchases of the owner paid by the company? Costs without papers?
 3. Loans **given** to the owner, staff, relatives or anyone abroad? Loans **paid back** this month: in which month was each one given, and was it declared then?
 4. Gifts, goods given for free, stock or equipment missing in a count?
@@ -69,11 +69,26 @@ The tax to pay is in whole GEL (TC 67(2)); in its own examples the tax office cu
 ## 5. Annexes
 | Annex | When |
 |---|---|
-| 1 | a dividend from profit of 2008 to 2016 |
+| 1 | a dividend from profit of 2008 to 2016: the credit for the old tax, see below |
 | **1²** | **every time row 27.1, 27.2 or 27.3 is used.** The month in which the money was taxed, the row of that return (a loan: 18.3), the amount. Never more than was taxed there |
 | **2** | **only in the March return:** stock at the end of last year, and fixed assets at book value. **Not zero if there is stock:** the office compares it with its count |
 | **3** | loans given, loans received, own capital, capital in other companies: opening balance of the month, plus, minus, closing balance. Whether it may stay empty in a month without changes was not found: read the instruction on the page |
 | 4 | March, and only with foreign related firms above 500,000 GEL a year |
+
+**Annex 1: how much old tax comes off** (O996 40¹(6), TC 309(92) and (93)). The sums in rows 2 to 4 are for **all the years 2008 to 2016 together,** not only for the year of the dividend:
+| Row | What goes in |
+|---|---|
+| 1 | the dividend from this old profit, paid now (= row 16.1.1) |
+| 2 | profit tax of 2008 to 2016 that was charged **and paid** |
+| 3 | net profit of 2008 to 2016 in total, years with a loss taken off |
+| 4 | own shares given to the owners instead of a dividend from that profit, normally 0 |
+| **5** | **credit = row 1 x row 2 / (row 3 minus row 4)** |
+
+Row 25.1 = row 5, but never more than the tax on row 16.1.1 (row 16.1.1 / 0.85 x 15%).
+
+**Ask for rows 2, 3 and 4 first; they stand in the old returns and books. Never assume the full credit.** Without them give the tax before the credit and say "minus the credit for the old tax, still to be worked out". Old tax that was charged or paid only after the dividend: annex 1¹, accountant.
+
+Example (invented): 17,000 from profit of 2014 goes to a Georgian LLC. For 2008 to 2016 together: tax paid 12,000, net profit 80,000, no shares given. Rows 16.1 and 16.1.1: 17,000. Row 24: 17,000 / 0.85 x 15% = 3,000. Annex 1: 17,000 x 12,000 / 80,000 = **2,550,** under the limit of 3,000, so row 25.1 = 2,550. Row 28: **450 to pay.** With the full credit assumed it would wrongly be 0.
 
 ## 6. Dividend: the second return
 The owner's **5%** is not in this return. It goes into the **monthly withholding return** ("გადახდის წყაროსთან დაკავებული გადასახადის დეკლარაცია", `pages.md` 4):

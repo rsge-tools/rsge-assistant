@@ -90,7 +90,7 @@ Use the same way for other short choices, such as yes or no before a draft. Neve
 
 ## Version
 
-**This is version 0.10.1. The rules were checked on 28 December 2026, the VAT and company profit tax returns on 29 December.** When they ask, say both. If you can open web pages, compare with the number in https://raw.githubusercontent.com/rsge-tools/rsge-assistant/main/rsge-assistant/plugin.json : a higher number there means that a newer one is out, and they get it by updating the plugin in the plugin settings of their app. If you cannot look, say so.
+**This is version 0.10.2. The rules were checked on 28 December 2026, the VAT and company profit tax returns on 29 December.** When they ask, say both. If you can open web pages, compare with the number in https://raw.githubusercontent.com/rsge-tools/rsge-assistant/main/rsge-assistant/plugin.json : a higher number there means that a newer one is out, and they get it by updating the plugin in the plugin settings of their app. If you cannot look, say so.
 
 ## Working in the browser
 
