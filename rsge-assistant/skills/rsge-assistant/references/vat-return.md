@@ -59,7 +59,7 @@ Amounts without VAT, then the VAT. Leave out rows with nothing. **Work in this o
 |---|---|---|
 | **1** | pay | VAT on sales and advances, from annex ა I row 15. A second line asks how much of it is for real estate |
 | 2, 3, 5 | information | carried over from annex ა I: 2 = rows 1 to 8 (an advance from an earlier month is not in it), 3 = rows 9 to 14, 5 = rows 14¹ to 14³. They do not change the tax |
-| 4, 4¹ to 4⁵ | information | 4 sales whose place is outside Georgia · **4¹ an advance taxed in an earlier month, for goods delivered now:** the amount, without VAT (?) · 4² to 4⁵ whole businesses and assets handed over |
+| 4, 4¹ to 4⁵ | information | 4 sales whose place is outside Georgia · **4¹ an advance taxed in an earlier month, for goods delivered now** (75(3³)): the amount, without VAT (?) · 4² to 4⁵ whole businesses and assets handed over |
 | **6 / 7** | pay / less | an earlier sale corrected up / down |
 | **8** | pay | reverse charge, from annex ა II row 4 |
 | 9 / 10 | pay / less | reverse charge corrected up / down |
@@ -69,7 +69,7 @@ Amounts without VAT, then the VAT. Leave out rows with nothing. **Work in this o
 | 15, 16 | calculated | total to pay, total less |
 | **17** | calculated | **tax to pay** = 15 minus 16 |
 | **18** | calculated | **credit left over** = 16 minus 15 |
-| 19 / 20 | pay / less | **December only:** taxed and VAT-free sales together, after the year's real share is known (`vat.md` 4) |
+| 19 / 20 | pay / less | **December only:** taxed and VAT-free sales together, after the year's real share is known (`vat.md` 4). **Not inside box 17 or 18:** they go to the account card on their own (75(5)) |
 
 ## 3. Example (invented)
 November 2026: sales with invoices 42,000 + 7,560 VAT; cash register 9,440 with VAT inside (8,000 + 1,440); advance 5,900 with VAT inside (5,000 + 900); export 10,000; a customer returned goods, correction invoice -1,000 and -180; foreign adverts 2,000 (360); purchases in Georgia 2,700 VAT; a cooling machine 900 VAT; import 1,000 VAT.
@@ -99,12 +99,12 @@ November 2026: sales with invoices 42,000 + 7,560 VAT; cash register 9,440 with 
 4. Fill the steps from left to right with the table from section 2. Totals are calculated. We do not know which boxes are locked, and whether customs declarations or cash register sales come in by themselves: compare what the page shows with the table, and never type over a figure you cannot explain.
 5. Read all figures back from the page. Box 17 or 18 must match the table; if it differs by more than the rounding, stop and find out why. "შენახვა" saves the draft.
 6. **Leave "გადაგზავნა" to the person.** It files the return, and nothing in it can be changed afterwards, only by a new corrected return. Some AI browsers cannot send: `declaration.md` 5.
-7. Payment: box 17 minus a plus on the account card, treasury code 101001000. Filed is not paid.
+7. Payment: box 17 minus a plus on the account card, treasury code 101001000. In December add box 19 or take off box 20. Filed is not paid.
 
 "შევსების ინსტრუქცია" on the page opens the official instruction, and "?" beside a box explains it. Read them when the page and this guide differ.
 
 ## 6. Zero month, credit, correction
-- **Nothing sold:** a registered company files every month, zero or not; saying nothing does not count as a zero return for it (O996 74(2)). Late with zero tax: no late fine (TC 274(3)). Look for foreign services, imports and purchase invoices even so. Which button makes an empty return was not found.
+- **Nothing sold:** a registered company files every month, zero or not; saying nothing does not count as a zero return for it (O996 74(2)). Not for months in which it is registered as in bankruptcy or liquidation. For a private entrepreneur silence counts as zero, but filing is the safe way. Late with zero tax: no late fine (TC 274(3)). Look for foreign services, imports and purchase invoices even so. Which button makes an empty return was not found.
 - **More credit than tax:** box 18 goes to the account card and pays later tax by itself, or can be asked back: `vat.md` 5, with the 31 December trap.
 - **A mistake in a filed return:** a new return for the **same month**, marked "დაზუსტებული". **Fill in everything again, not only what was forgotten:** the new one replaces the old one. In an official example a corrected return with only the missing invoices wiped out 12,000 GEL of declared tax. Not possible while a tax audit of that period is announced or running (TC 69(4)). Old and new figures side by side first; the person decides.
 - **Goods returned, price changed, deal cancelled:** no mistake. It goes into the month when it happens (O996 73³), with a correction invoice.

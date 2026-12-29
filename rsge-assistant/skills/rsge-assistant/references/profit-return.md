@@ -41,8 +41,8 @@ An ordinary LLC uses only the first column of amounts (15%). Leave out what does
 
 | Row | What goes in |
 |---|---|
-| **16.1** | **dividend** to private persons, foreign companies, non-profits or tax-free firms. **Not** to an ordinary Georgian LLC |
-| 16.1.1 | of 16.1: the part from profit of 2008 to 2016. Its old tax comes off in row 25.1 through annex 1 |
+| **16.1** | **dividend** to private persons, foreign companies, non-profits or tax-free firms. **Not** to an ordinary Georgian LLC, unless the profit is from 2008 to 2016. Also what an owner gets when the company closes, lowers its capital or buys a share back: only the part above what the owner really paid in |
+| 16.1.1 | of 16.1: the part from profit of 2008 to 2016. Here a dividend to a Georgian LLC counts too. Its old tax comes off in row 25.1 through annex 1 |
 | 16.3 | sold too cheap to the owner or another related person (16.3.1), bought too dear from them (16.3.2): the difference to the market price. The missing interest on a cheap loan to an owner who does not work there belongs here too (?); for staff and the director it is salary (`company.md` 4) |
 | **17.1** | **costs without papers** |
 | **17.2** | **private costs of the owner,** and other costs that do not serve the business. Not if they were taxed as salary |
@@ -64,7 +64,7 @@ An ordinary LLC uses only the first column of amounts (15%). Leave out what does
 | **28** | calculated: **tax to pay** = 26 minus 27 |
 | **29** | calculated: **tax to get back** = 27 minus 26 |
 
-The tax to pay is in whole GEL (TC 67(2)); in its own examples the tax office cuts the tetri off. The rows before it may show tetri, and 1 GEL of difference is normal. A loan to an ordinary Georgian LLC goes into no row (annex 3 only).
+The tax to pay is in whole GEL (TC 67(2)); in its own examples the tax office cuts the tetri off. The rows before it may show tetri, and 1 GEL of difference is normal. A loan to an ordinary Georgian LLC goes into no row (annex 3 only). Passing on a dividend that the company itself received from a foreign company (not in a low-tax country) since 2017 is not taxed again and stays out of 16.1.
 
 ## 5. Annexes
 | Annex | When |
