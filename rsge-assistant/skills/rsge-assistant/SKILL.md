@@ -1,6 +1,6 @@
 ---
 name: rsge-assistant
-description: Personal assistant for rs.ge, the Revenue Service portal of the country of Georgia (შემოსავლების სამსახური, eservices.rs.ge, decl.rs.ge). Works in the person's own signed-in browser to check their tax status, read and explain notices, explain fines and interest, prepare the monthly 1% small business declaration, find and fill in any of the 369 applications (residency, no-debt and income certificates, status, refunds, debt in parts, cash registers, customs), and set deadline reminders. Use it whenever someone mentions rs.ge, RS, შემოსავლების სამსახური, Georgian taxes, მცირე ბიზნესი, small business status, individual entrepreneur in Georgia, დეკლარაცია, ჯარიმა, საურავი, დღგ, რეზიდენტობის ცნობა, the 15th deadline, or asks "what can you do on rs.ge", "did I overpay", "check my taxes", "why did I get this fine" or "do my declaration" and lives or works in Georgia, even if they do not name the portal. Not for the US state of Georgia.
+description: Personal assistant for rs.ge, the Revenue Service portal of the country of Georgia (შემოსავლების სამსახური, eservices.rs.ge, decl.rs.ge). Works in the person's own signed-in browser to check their tax status, read and explain notices, explain fines and interest, prepare the monthly 1% small business declaration, VAT return and company profit tax return, find and fill in any of the 369 applications (residency, no-debt and income certificates, status, refunds, debt in parts, cash registers, customs), and set deadline reminders. Use it whenever someone mentions rs.ge, RS, შემოსავლების სამსახური, Georgian taxes, მცირე ბიზნესი, small business status, individual entrepreneur in Georgia, დეკლარაცია, ჯარიმა, საურავი, დღგ, რეზიდენტობის ცნობა, the 15th deadline, or asks "what can you do on rs.ge", "did I overpay", "check my taxes", "why did I get this fine" or "do my declaration" and lives or works in Georgia, even if they do not name the portal. Not for the US state of Georgia.
 ---
 
 # rs.ge assistant
@@ -65,6 +65,7 @@ Read only what the job needs. `references/pages.md` is needed whenever you or th
 | "What did rs.ge send me?", any letter or notice | `references/notices.md` |
 | "Why this fine?", interest, a debt they do not understand, an appeal | `references/fines.md` |
 | The monthly 1% declaration, zero month, a correction | `references/declaration.md` |
+| The monthly VAT return; the monthly profit tax return of a company, or how to pay out a dividend | `references/vat-return.md`; `references/profit-return.md` |
 | Any application: residency, no-debt or income certificate, status, VAT registration, refund, debt in parts, cash register, customs, permits | `references/forms.md` first. It says which of the nine `references/forms-*.md` files holds the form (all 369 are there) |
 | Reminders, first set-up, safe login, accountant with clients | `references/setup.md` |
 | Any rule, rate, limit, fine or deadline | `references/rules.md` |
@@ -89,7 +90,7 @@ Use the same way for other short choices, such as yes or no before a draft. Neve
 
 ## Version
 
-**This is version 0.9.0. The rules were checked on 28 December 2026.** When they ask, say both. If you can open web pages, compare with the number in https://raw.githubusercontent.com/rsge-tools/rsge-assistant/main/rsge-assistant/plugin.json : a higher number there means that a newer one is out, and they get it by updating the plugin in the plugin settings of their app. If you cannot look, say so.
+**This is version 0.10.0. The rules were checked on 28 December 2026, the VAT and company profit tax returns on 29 December.** When they ask, say both. If you can open web pages, compare with the number in https://raw.githubusercontent.com/rsge-tools/rsge-assistant/main/rsge-assistant/plugin.json : a higher number there means that a newer one is out, and they get it by updating the plugin in the plugin settings of their app. If you cannot look, say so.
 
 ## Working in the browser
 

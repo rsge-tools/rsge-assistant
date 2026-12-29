@@ -51,13 +51,13 @@ The rules behind single applications (debt in parts, renting a home, wrong recei
 - Services tied to real estate follow the property. Goods exports do count (TC 165(7)).
 - Proof to keep for foreign clients: contract with name and address, foreign registration or tax number, invoices, bank statements. (Common sense, no official list found.)
 - What rs.ge's automatic letter "above 90,000 GEL in 11 months" counts is not published. It may include foreign income.
-- **Reverse charge:** a Georgian business that buys services from abroad (software, adverts, freelancers) owes 18% VAT on them even without being registered, by the 15th of the next month (TC 161, 165², 168(4)); free only if the service is VAT-exempt. By the wording of the law it stays due even when the seller already added Georgian VAT (?). Details: `savings.md` 7, `vat.md` 6. Accountant.
+- **Reverse charge:** a Georgian business that buys services from abroad (software, adverts, freelancers) owes 18% VAT on them even without being registered, by the 15th of the next month (TC 161, 165², 168(4)): registered in the VAT return, not registered on a separate calculation (O996 65); free only if the service is VAT-exempt. By the wording of the law it stays due even when the seller already added Georgian VAT (?). Details: `savings.md` 7, `vat.md` 6. Accountant.
 - Leaving VAT: 12-month sales at or under 100,000 and a year since registration. The stock that is left is taxed (`vat.md` 9).
 - **Advances do not count to the 100,000, rent does,** by our reading homes too (?) (`vat.md` 2). VAT on purchases, refunds, invoices: `vat.md`.
 
 ## 4. Other taxes, short
 - Yearly income tax 20%; home rented out to a tenant for living 5% (with a company as tenant it depends on the register: `rules-forms.md` 2); gain on a home sold within 2 years or a car within 6 months 5%, later free; other things 20% within 2 years, later mostly free (TC 81, 82). Traps: `savings.md` 4.
-- LLC: 15% on distributed profit and some costs, counted as payout / 0.85 x 15%, plus 5% on dividends (TC 97, 98, 130). Traps: `company.md`.
+- LLC: 15% on distributed profit and some costs, counted as payout / 0.85 x 15%, plus 5% on dividends (TC 97, 98, 130). Traps: `company.md`; the return: `profit-return.md`.
 - Individual property tax: none, except land, when the family's income last year was 100,000 GEL or less (TC 206). **Only for returns due in 2026 and later;** before that the limit was 40,000, with a low rate up to 100,000. For the 1% status only 25% of turnover counts as family income (TC 202(6)). Many have overpaid: `savings.md` 2.
 - Foreign bank account of an entrepreneur or company: tell rs.ge within 5 working days of opening (TC 43(2)).
 

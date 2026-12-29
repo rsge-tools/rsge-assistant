@@ -2,6 +2,8 @@
 
 მცირე ბიზნესის სტატუსის მქონე ფიზიკური პირის საშემოსავლო გადასახადის ყოველთვიური დეკლარაცია. File and pay by the **15th of the next month** (moved to the next working day if it falls on a day off). File every month, zero months too.
 
+Other returns: VAT `vat-return.md`, company profit tax `profit-return.md`.
+
 This guide fits a person who keeps books on the cash method and is not registered for VAT. A VAT-registered person must use the accrual method and also boxes 22 to 24: send them to an accountant.
 
 ## 1. Collect

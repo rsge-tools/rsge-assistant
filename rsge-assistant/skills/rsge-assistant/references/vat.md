@@ -7,6 +7,8 @@ No mark = read in the official text. (?) = our reading or not settled: say so. *
 ## Contents
 1 Questions and dates · 2 Near the limit · 3 New VAT payer · 4 VAT you can take back · 5 Refund of a VAT credit · 6 Foreign sellers · 7 Invoices · 8 Selling a building or a business · 9 Leaving VAT · 10 Fines
 
+**To fill in the monthly VAT return, read `vat-return.md`:** every box, an example, checks and clicks.
+
 ## 1. Questions and dates
 Ask what fits, before the answer and with answers to click (`questions.md`). A VAT payer files every month by the 15th, companies also for months without sales. This guide finds the usual gaps; a full VAT check needs an accountant.
 
@@ -47,7 +49,7 @@ People charge VAT from the first day and never claim this.
 ## 4. VAT you can take back on purchases
 - **An invoice belongs to its own year** (not for stock and equipment under section 3). It can go into any return of that year, at the latest December's. A 2025 invoice in a 2026 return can be refused; correct a 2025 return instead (TC 178(დ)).
 - **After 3 years it is gone.** Purchases of 2023: corrected 2023 return by 31 December 2026. Of 2024: by 31 December 2027. Of 2025: by 31 December 2028.
-- Basis is the tax invoice, a customs declaration or a filed reverse-charge calculation, never a receipt (TC 176).
+- Basis is the tax invoice, a customs declaration or, for services from abroad, the amount shown in the VAT return itself, never a receipt (TC 176).
 - None for entertainment and representation (TC 178(ა)). For cars no general ban was found; private use lowers it.
 - **Taxed and VAT-free sales together:** for costs shared by both, the share of last year is used through the year. In the **December return** it is replaced by the real share of this year (TC 177). Example: 10,000 VAT on shared costs, 60% last year, 75% this year: 1,500 more. VAT-free share under 5%: everything counts.
 - **The customer never paid:** the VAT stays due. It goes down only when goods come back, the price is changed by agreement or the deal is cancelled, in the month when that happens (TC 179, O996 73³). No relief for bad debts was found (?).
@@ -60,10 +62,10 @@ People charge VAT from the first day and never claim this.
 - A credit not asked for pays later tax debts by itself. The right to ask ends 3 years after the end of its year.
 
 ## 6. Foreign sellers: software, cloud, adverts, freelancers
-- A business in Georgia, registered or not, owes the 18% itself (reverse charge, by the 15th, form III-19: `savings.md` 7). A registered business takes the same sum as credit in the same return, so it normally costs nothing. It **cannot** deduct Georgian VAT that the seller put on the bill (TC 176).
+- A business in Georgia, registered or not, owes the 18% itself (reverse charge, by the 15th). **Not registered:** separate calculation, form III-19 (`savings.md` 7). **Registered: in the VAT return,** not on that form (O996 65(3)), and the same sum is taken as credit in the same return, so it normally costs nothing. It must stand in both places (`vat-return.md`). It **cannot** deduct Georgian VAT that the seller put on the bill (TC 176).
 - **"The bill already shows Georgian VAT" does not end the duty.** The foreign seller owes VAT only on sales to private people, and no rule was found that frees the business buyer (TC 161(2), 165²(2)). So the business may pay twice. No ruling on this exact case was found (?).
   - Do now: enter the business name and **tax number** in the seller's billing settings as a business account, so that it stops adding VAT. Ask the seller, not rs.ge, for the VAT already charged.
-  - This month: file the calculation by the 15th as usual, on the price of the service; ask the hotline 2 299 299 whether the seller's VAT belongs to that price.
+  - This month: declare it by the 15th as usual, on the price of the service; ask the hotline 2 299 299 whether the seller's VAT belongs to that price.
   - For old months: ask the Revenue Service in writing or an accountant before filing large sums. Open is also whether the 18% counts on the price with or without the seller's VAT (?).
 - **Paid it before registering for VAT?** It can come back later when the service is used after registration, for example a prepaid project (O996 73²(ზ)). Used-up adverts do not count (?).
 
@@ -72,6 +74,7 @@ People charge VAT from the first day and never claim this.
 - **From 1 February 2027 the buyer must confirm or reject** e-invoices for advances and corrections by the 10th of the next month. What is open that day: by 10 February. No fine is named, and silence is not said to mean yes (O996 51(8), 112(82)). An unanswered wrong advance invoice cannot be cancelled by the seller alone.
 - Confirm nothing that was not bought: credit on an invoice without a real purchase costs 200% (TC 280).
 - **Advance payments:** a registered seller owes VAT in the month the money comes, and the buyer can take it on the advance invoice (TC 163).
+- An invoice that already stands in a filed return can be cancelled only after an application to the tax office (O996 54(3¹)).
 - Gifts are VAT-free only up to 50 GEL for one person a year. Goods taken home by the owner are taxed if VAT was deducted on them.
 
 ## 8. Selling a building or a whole business

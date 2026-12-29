@@ -8,7 +8,7 @@
     {
       "name": "rsge-assistant",
       "source": "./rsge-assistant",
-      "description": "Your own AI helps you with rs.ge, the tax portal of the country of Georgia: status check, notices, fines, the 1% declaration, all 369 applications."
+      "description": "Your own AI helps you with rs.ge, the tax portal of the country of Georgia: status check, notices, fines, the 1% declaration, VAT and company profit tax returns, all 369 applications."
     }
   ]
 }

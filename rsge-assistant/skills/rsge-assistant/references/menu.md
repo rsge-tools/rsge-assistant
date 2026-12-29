@@ -15,7 +15,7 @@ Write the list in the person's language, numbered, one short line each. If one w
 | 7 | **Ask before I do it:** sell a home or car, accept a gift, pay a freelancer or a foreign company, order a parcel, import a car. Ask what they are about to do | `savings.md`: 4 selling, 6 gifts, 7 foreign company, 8 paying people, 9 parcels and cars |
 | 8 | **My next deadlines, and reminders** | `rules.md` 1, `setup.md` |
 | 9 | **Safe set-up:** a separate login that cannot send anything, or work for an accountant's clients | `setup.md` |
-| 10 | **I have a company or a farm, pay VAT, work with a free zone, am a foreigner, or a Georgian who lives or earns abroad:** what people in my case overlook, and what they can get back | `company.md`, `farms.md`, `vat.md`, `free-zones.md`, `foreigners.md`, section 1 of each |
+| 10 | **I have a company or a farm, pay VAT, work with a free zone, am a foreigner, or a Georgian who lives or earns abroad:** what people in my case overlook, and what they can get back. Also the monthly VAT return and the company profit tax return, box by box | `company.md`, `farms.md`, `vat.md`, `free-zones.md`, `foreigners.md`, section 1 of each; `vat-return.md`, `profit-return.md` |
 
 Add under the list: "I look, explain and prepare. You sign in, send, sign and pay yourself." Then ask which number they want. If they cannot decide, recommend number 1.
 

@@ -123,7 +123,9 @@ Tried on 28 Dec 2026, look only. Reading works on all the pages above that we op
 | Small business, monthly | 1 page, then result |
 | Withholding and salary, monthly | 1 kind of payer; 2 annex A: each person paid; 3 annex D: private use of the company car; 4 annex E: payments not taxed at source; 5 main part, calculated; result |
 | Income tax on supply of property/asset, monthly | for a private person who sold something with a taxable gain (`savings.md` 4); in the monthly list, not opened by us |
-| Reverse-charge VAT, monthly | 1 foreign supplier, service, date, amount; 2 totals; 3 foreign goods; 4 to 7 the rest; result |
+| VAT, monthly | not seen by us; the official boxes in the order to fill them: `vat-return.md` |
+| Company profit tax, monthly | not seen by us; the official rows: `profit-return.md` |
+| Reverse-charge VAT, monthly (only without VAT registration) | 1 foreign supplier, service, date, amount; 2 totals; 3 foreign goods; 4 to 7 the rest; result |
 | Yearly income tax | opens on last year. Annexes: A micro business; B other income (kind, amounts, relief, rate); C salary from diplomatic organisations or free zones; D loans, with a tick if none; result |
 
 ## 5. Words

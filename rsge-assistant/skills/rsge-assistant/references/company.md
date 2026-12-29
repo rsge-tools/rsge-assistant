@@ -7,6 +7,8 @@ No mark = read in the official text. (?) = our reading or not settled: say so. *
 ## Contents
 1 Questions and dates · 2 What an LLC really pays · 3 Costs taxed like a dividend · 4 Loans to owners and others · 5 Money out with less tax · 6 The cash box · 7 Staff, director, pension · 8 Returns, also of a sleeping company · 9 Property tax · 10 Special statuses · 11 Closing · 12 Not known
 
+**To fill in the monthly profit tax return, read `profit-return.md`:** every row, an example and clicks.
+
 ## 1. Questions and dates
 This guide finds the usual traps and forgotten money. It is no audit of the books: for anything above about 1,000 GEL send the person to their accountant with the finding. VAT: `vat.md`.
 
@@ -44,14 +46,14 @@ In the month they are paid, also when the company makes a loss: cost / 0.85 x 15
 - **services** from somebody with **micro** status always, **goods** from them only without a waybill or purchase act; purchases from somebody whose activity is under a fixed tax (not the 3% kind)
 - loan interest above 24% a year, except banks and microfinance
 - **goods bought from any private person without a waybill or invoice: from 1 December 2026 they need an electronic purchase act on rs.ge** by the last day of the next month. December 2026: by 31 January 2027 (`farms.md` 4)
-- gifts, and goods missing in the stock count
+- gifts (not if taxed as the receiver's income, not to a firm on this same tax model), and goods missing in the stock count
 - advances and loans to firms in low-tax countries and to tax-exempt persons, also to a company in a **free industrial zone** (`free-zones.md` 5); they come back when the goods arrive
 
-**Guests, client dinners, souvenirs:** free up to 1% of **last** year's income, only the part above is taxed. If last year's costs were higher than the income: 1% of the costs. In the first year: 1% of this year's costs. Income 300,000, dinners 4,000: tax on 1,000 = 176 GEL, not 706. Tax paid on costs inside the limit can be corrected for 3 years.
+**Guests, client dinners, souvenirs:** free up to 1% of **last** year's income, only the part above is taxed. If last year's costs were higher than the income: 1% of the costs. In the first year: 1% of this year's costs, and the excess may wait for the December return. Income 300,000, dinners 4,000: tax on 1,000 = 176 GEL, not 705. Tax paid on costs inside the limit can be corrected for 3 years.
 
 ## 4. Loans to owners and others
 - **A loan to a private person or abroad is taxed like a payout in the month it is given** (17.65% on top; whether the 5% of a dividend is due too was not found (?)). It is no tax-free way to take money out (TC 98²(3)(ზ)).
-- **When it is paid back, the tax comes back,** in the return of the month of repayment (TC 98²(8), guide N2617). Often forgotten. 40,000 repaid = 7,059 GEL. Past 3 years can be corrected.
+- **When it is paid back, the tax comes back,** in the return of the month of repayment (TC 98²(8), guide N2617). Often forgotten. 40,000 repaid = 7,058 GEL. Past 3 years can be corrected.
 - **The loan was never declared?** Repair it before a check starts and take the credit in the month of the repayment. If a return for that month was filed, correct it: normally only interest. If none was filed, count with the late fine too. Accountant.
 - Company money kept in a bank as security for the owner's private loan is taxed like a loan (TC 98²(3)(ზ¹)).
 - Cheap loans cost extra: for staff and the director the interest missing up to 20% a year counts as salary. For an owner who does not work there, the missing market interest is taxed at 15/85 every month.
@@ -79,7 +81,8 @@ Cash that is in the books but not in the till counts as **salary of the director
 - A director without pay: no official text found that allows it or demands a minimum (?). Accountant.
 
 ## 8. Returns, also of a sleeping company
-- A return that was not filed counts as a zero return, so a company with nothing to declare gets no late fine (TC 67(4)). **Not if it is registered for VAT:** then profit tax, salary and VAT returns are due every month, zero or not (O996 40(3)).
+- A return that was not filed counts as a zero return, so a company with nothing to declare gets no late fine (TC 67(4)). **Not if it is registered for VAT:** then profit tax, salary and VAT returns are due every month, zero or not (O996 40(3)); for the profit tax return not while bankruptcy or liquidation is registered.
+- **The March profit tax return (due 15 April)** also asks for the stock and fixed assets at the end of last year. Zero there although there is stock is held against the company later.
 - Something was due after all, for example one private cost? Then the return is late: 5%, after 2 months 10% of that tax, plus interest.
 - The information card on rs.ge shows which returns are ticked. Untick what is not due.
 - **The yearly financial statement by 1 October goes to reportal.ge, not to rs.ge,** also for a sleeping LLC. Smallest size: 500 GEL fine, possible since the statements for 2024; the service may warn first. File missing years now. The notice can come through rs.ge.

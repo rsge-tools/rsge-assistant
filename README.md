@@ -12,6 +12,7 @@ A plugin that lets your own AI (Claude, and later ChatGPT) help you with **rs.ge
 - **Look for money you may be missing, and traps:** overpaid property tax, refunds for past years, selling a home or car, reliefs, gifts, foreign software and VAT. Also the usual traps for small companies, farms, VAT payers, free industrial zones and foreigners in Georgia, and land tax rates by municipality.
 - **Explain a letter or a fine:** what happened, why, what to do and by when.
 - **Prepare the monthly 1% declaration** of a small business from your figures.
+- **Prepare the monthly VAT return and the company profit tax return,** box by box, with checks before you send. These two are written from the official forms; we have not seen them on the screen yet, and the assistant says so.
 - **Find and fill an application:** it has a list of all 369 forms and what they ask for (residency, no-debt and income certificates, status changes, refunds, paying a debt in parts, cash registers, customs and more).
 - **Remind you** before the 15th.
 
