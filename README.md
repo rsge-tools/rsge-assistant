@@ -33,7 +33,8 @@ Anthropic, the maker of Claude, [strongly advises against](https://claude.com/do
    No field to type in? Choose **Add from a repository** first.
 3. Choose **rsge-assistant** in the list and press **Add** (some versions of the app say **Install**). It then works in chats and in Claude Code, on every plan. In a company account the owner may have switched this off.
 4. For work inside rs.ge, open the browser built into the Claude desktop app and sign in to rs.ge there yourself. A declaration cannot be sent from that browser: the assistant saves the draft, and you send it from your own browser. The **Claude in Chrome** extension is the second choice; if it is not connected, the assistant offers the built-in browser. Both need a paid Claude plan. Without a browser the assistant still explains, calculates and tells you what to click.
-5. Write: *What can you do on rs.ge?* It shows a numbered list, and you click or write a number. *Which version are you?* tells you whether yours is the newest. Or start at once: *Check my rs.ge.*
+5. For the newest tax rules in chats and Cowork: open the plugin, tab **Connectors**, and connect **rsge-guides**. It needs no account and no password. Claude Code connects by itself. Without it everything still works, with the rules that came with the plugin.
+6. Write: *What can you do on rs.ge?* It shows a numbered list, and you click or write a number. *Which version are you?* tells you whether yours is the newest. Or start at once: *Check my rs.ge.*
 
 **In Claude Code, one line:**
 
@@ -44,7 +45,10 @@ Anthropic, the maker of Claude, [strongly advises against](https://claude.com/do
 It stays on that computer. Older versions of Claude Code need two steps: `/plugin marketplace add rsge-tools/rsge-assistant`, then `/plugin install rsge-assistant@rsge-tools`.
 
 ## Privacy
-See [PRIVACY.md](PRIVACY.md). In short: the plugin is only text files. It has no server and sends nothing to its makers.
+See [PRIVACY.md](PRIVACY.md). In short: the plugin is text files plus the address of our small guide server. Claude asks that server for the newest tax rules, by guide name, form number, date or a few general words such as "residency certificate". Claude is told never to send names, ID numbers, amounts or anything from your rs.ge account. The server keeps nothing. To use only the built-in guides, disconnect **rsge-guides**.
+
+## Newest tax rules
+Tax rules change often. When the guide server answers, Claude takes rates, limits, dates and the list of applications from there. How Claude works, and what it may not do, comes only from the files in this plugin. When the server does not answer, Claude uses the rules inside the plugin and tells you their date.
 
 ## Licence
 MIT, see [LICENSE](LICENSE). Free to use, copy and change. It comes with no guarantee.

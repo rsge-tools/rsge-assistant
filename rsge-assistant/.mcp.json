@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "rsge-guides": {
+      "type": "http",
+      "url": "https://rsge-assistant.wiredkits.workers.dev/mcp"
+    }
+  }
+}
