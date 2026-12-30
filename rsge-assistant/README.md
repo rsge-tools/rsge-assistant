@@ -18,9 +18,9 @@ In Claude Code, install it with:
 
 ## What it connects to
 - **rsge-guides**, our small read-only server at `https://rsge-assistant.wiredkits.workers.dev/mcp` (hosted by Cloudflare). It gives out the newest tax facts: rates, limits, dates and the list of applications. Claude sends it the name of a guide, a section or form number, a date, or a few general words such as "residency certificate". Claude is told never to send names, ID numbers, amounts or anything from your rs.ge account. The server needs no account and keeps nothing. Claude Code connects to it at the start of a session.
-- **Without it** (disconnected or not answering) Claude uses the rules inside the plugin and tells you their date. How Claude works comes only from the files in this plugin, never from the server.
+- **Without it** (disconnected or not answering) Claude uses the rules inside the plugin and tells you their date. For the 175 customs and gambling applications the plugin itself holds only number and name, so Claude reads the boxes on the page of the form. How Claude works comes only from the files in this plugin, never from the server.
 - **GitHub**, only when you ask for the version: Claude may read this plugin's public `plugin.json` to see if a newer one is out.
-- **Official pages** (rs.ge, infohub.rs.ge, matsne.gov.ge), when a rule needs checking.
+- **Official pages** (rs.ge, infohub.rs.ge, matsne.gov.ge), when a rule needs checking, and the National Bank of Georgia (nbg.gov.ge) for an exchange rate: only the currency and the date go there.
 
 Privacy: https://github.com/rsge-tools/rsge-assistant/blob/main/PRIVACY.md
 

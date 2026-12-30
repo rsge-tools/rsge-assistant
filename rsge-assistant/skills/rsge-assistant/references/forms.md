@@ -5,7 +5,7 @@ Page: https://eservices.rs.ge/ServiceRequests.aspx, button "ახალი გ�
 Opening or filling a form saves nothing. Only the green **გაგზავნა** sends, and the person presses it. If they leave the page, the text is lost, so prepare it in chat first.
 
 ## Find the right form
-Every form was opened on 28 Dec 2026 and none was sent. The boxes of 346 forms are noted; for the other 23 the entry says so. Each file starts with a contents table (number and English name), then one short entry per form. **The files are long: read the contents table, then only the entry you need** (search for `### NUMBER ·`). If you can search files, search all `forms-*.md` for the Georgian or English word.
+Every form was opened on 28 Dec 2026 and none was sent. The boxes of 346 forms are noted; for the other 23 the entry says so. The first five files start with a contents table and give the boxes of each form. **The three customs files and the gambling file give only number and names:** for the boxes use `get_form` when the server is there, otherwise open the page of the form or ask the person to read the boxes to you. The conditions of every form stand in the "ინფო" text at the bottom of the page: read it, or ask the person to paste it. **The files are long: read the contents table, then only the entry you need** (search for `### NUMBER ·`). If you can search files, search all `forms-*.md` for the Georgian or English word.
 
 | File | What is inside |
 |---|---|
